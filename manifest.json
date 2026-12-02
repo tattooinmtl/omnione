@@ -1,12 +1,12 @@
 {
  "app": "omnione",
- "version": "0.17.0",
- "build": "0e9bf6ebccad",
- "commit": "7d2c2274e368",
- "date": "2026-12-02T16:50:42-05:00",
+ "version": "0.17.1",
+ "build": "df4268aae156",
+ "commit": "cddde2c26aff",
+ "date": "2026-12-02T18:07:53-05:00",
  "setup": {
-  "version": "1.2",
-  "source": "897d6f692aa4"
+  "version": "1.3",
+  "source": "2faed64d946c"
  },
  "files": [
   {
@@ -16,12 +16,12 @@
   },
   {
    "p": "bin/OmniOne.exe",
-   "h": "9e613587aacdf143783db5291a09b98eb0dc61206a9d1d81e7bf9bcb81765a67",
+   "h": "b4ff067b1ba2a0e412a2de2aee2a3c6a5336cd1154a41653f203e6720d9f5f44",
    "s": 7725568
   },
   {
    "p": "build.json",
-   "h": "33fe1eae01234b04816ccb3226b3ffca95f053235a069af860049fbfb8141d4c",
+   "h": "b111d0d690e0d1efc58edc604b92738b913d73b752c247810a313827ed6d1d52",
    "s": 121
   },
   {
@@ -51,12 +51,12 @@
   },
   {
    "p": "package-lock.json",
-   "h": "24c8bf315e03dd697093531ece5e9b54d26755c534680ba2d71ac280d9be1091",
+   "h": "fab6fca2684140b5769bf7e6ae1675f57e95e948e63640b98b554c791aeef08b",
    "s": 183977
   },
   {
    "p": "package.json",
-   "h": "3d13a8d60abcd8364434c346fc91226b607dce6870c9ed8ee27ed399713db5be",
+   "h": "0102316f3498426774a6d48b4f5748e01d383b6f8e1f7a1e0e3b6edea556a82b",
    "s": 1426
   },
   {
