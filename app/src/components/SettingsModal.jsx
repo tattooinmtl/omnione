@@ -20,7 +20,7 @@ import './SettingsModal.css';
  *   AI           provider, model, API key, thinking, creativity
  *   Agent        instructions (like CLAUDE.md), project files, /commands,
  *                heartbeat, how it works, performance
- *   Personality  the role Omi-One plays, and custom ones
+ *   Personality  the role Omi plays, and custom ones
  *   Voice        how it sounds, the wake word, cloning a voice
  *   Camera       the live camera (ESP32 or webcam), test picture, on/off
  *   Media        defaults for pictures and music
@@ -230,7 +230,7 @@ function BehaviourSetting() {
         </select>
       </label>
       <p className="settings-modal__note">
-        For a big job Omi-One can send several helpers (subagents) off at once, each on its own part,
+        For a big job Omi can send several helpers (subagents) off at once, each on its own part,
         and gather their answers. Each one is a request to your AI provider at the same moment: MiniMax
         accepts 4 at once per key, so more than 4 makes the extra ones wait their turn.
       </p>
@@ -240,7 +240,7 @@ function BehaviourSetting() {
   );
 }
 
-/* How long Omi-One may work on one task before it stops, sums up and offers to continue. */
+/* How long Omi may work on one task before it stops, sums up and offers to continue. */
 function StepsSetting() {
   const [steps, setSteps] = useState(null);
   const [msg, setMsg] = useState({ text: '', error: false });
@@ -252,7 +252,7 @@ function StepsSetting() {
     const maxSteps = Number(e.target.value);
     try {
       setSteps(await post('/api/settings/steps', { maxSteps }));
-      setMsg({ text: `Omi-One can now take up to ${maxSteps} steps per task.`, error: false });
+      setMsg({ text: `Omi can now take up to ${maxSteps} steps per task.`, error: false });
     } catch (err) {
       setMsg({ text: err.message, error: true });
     }
@@ -261,13 +261,13 @@ function StepsSetting() {
     <section className="settings-modal__section">
       <h4>Steps per task</h4>
       <label>
-        <span>How long Omi-One may work on one task</span>
+        <span>How long Omi may work on one task</span>
         <select value={steps.maxSteps} onChange={change}>
           {steps.choices.map((n) => <option key={n} value={n}>{n} steps{n === 100 ? ' (default)' : ''}</option>)}
         </select>
       </label>
       <p className="settings-modal__note">
-        A step is one reply from the AI, with the tools it uses. At the limit Omi-One stops,
+        A step is one reply from the AI, with the tools it uses. At the limit Omi stops,
         tells you what's done and what's left, and you can press Continue. A higher limit
         lets long jobs (boards, big projects) run through, and uses more tokens.
       </p>
@@ -300,23 +300,23 @@ function WorkspaceSetting() {
       setBusy('');
     }
   };
-  const use = (root) => act('save', '/api/workspace', { root }, (j) => { setWs(j); setTyped(j.root); setMsg({ text: 'Omi-One now works in this folder.', error: false }); });
+  const use = (root) => act('save', '/api/workspace', { root }, (j) => { setWs(j); setTyped(j.root); setMsg({ text: 'Omi now works in this folder.', error: false }); });
   const browse = () => act('browse', '/api/workspace/browse', {}, async (j) => { if (j?.root) await use(j.root); });
   const reset = () => act('reset', '/api/workspace', { reset: true }, (j) => { setWs(j); setTyped(j.root); setMsg({ text: 'Back to the default folder.', error: false }); });
   const isDriveRoot = /^[A-Za-z]:[\\/]?$/.test(ws.root || '');
 
   return (
     <section className="settings-modal__section">
-      <h4>Omi-One’s folder</h4>
+      <h4>Omi’s folder</h4>
       <p className="settings-modal__lead">
-        Where Omi-One works directly: it creates and edits files here (following your permission mode) without preparing a fix.
+        Where Omi works directly: it creates and edits files here (following your permission mode) without preparing a fix.
       </p>
       <div className="settings-modal__ws-current">
         <code>{ws.root || '…'}</code>
         {ws.isDefault && <span className="settings-modal__ws-tag">default</span>}
       </div>
       {isDriveRoot && (
-        <p className="settings-modal__warn">This is a whole drive: Omi-One could edit any of your files on it without asking, and searches will be slow.</p>
+        <p className="settings-modal__warn">This is a whole drive: Omi could edit any of your files on it without asking, and searches will be slow.</p>
       )}
       <div className="settings-modal__form-row">
         <button type="button" className="settings-modal__save" onClick={browse} disabled={!!busy}>
@@ -350,7 +350,7 @@ function AccessTab({ onOpenDoctor }) {
           <li className="is-no"><b>Never reads secrets</b>: passwords, keys, tokens, <code>.env</code> files, browser logins, <code>.ssh</code>, FTP and other credential stores. What it reads goes to the AI provider, so these stay off-limits.</li>
           <li className="is-hold"><b>Changes outside its folder only through fixes you accept.</b> It prepares the fix; nothing happens until you press Apply in Doctor &amp; fixes. Files and settings are backed up so you can undo.</li>
           <li className="is-no"><b>Never touches Windows</b>: system folders, Program Files and other users’ files are refused, and OmniOne never runs as administrator, so Windows blocks them too.</li>
-          <li className="is-hold"><b>Commands always ask first</b>, every time, and never run while Omi-One is acting on its own.</li>
+          <li className="is-hold"><b>Commands always ask first</b>, every time, and never run while Omi is acting on its own.</li>
         </ul>
         {onOpenDoctor && <button type="button" className="settings-modal__ghost" onClick={onOpenDoctor}>Open Doctor &amp; fixes</button>}
       </section>

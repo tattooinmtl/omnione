@@ -1,7 +1,7 @@
 // /btw: a quick side question.
 //
-// The user asks something "by the way" (often while Omi-One is busy with a
-// task). Omi-One answers from the conversation so far and what it knows,
+// The user asks something "by the way" (often while Omi is busy with a
+// task). Omi answers from the conversation so far and what it knows,
 // in one model call with no tools: it can't start, change or interrupt any
 // work. The question and the answer are not added to the conversation, so
 // the task carries on exactly as before.
@@ -13,7 +13,7 @@ import { getMessages, sessionExists } from './sessions.js';
 const MAX_QUESTION = 2000;
 
 const SYSTEM = [
-  'You are Omi-One, the AI inside OmniOne.',
+  'You are Omi, the AI inside OmniOne.',
   'The user is asking a quick side question ("by the way"), possibly while you are in the middle of a task.',
   'Answer briefly and directly, from the conversation below and what you know.',
   'For this answer you have no tools: you cannot run, read, change or start anything, and the task in progress continues unchanged.',

@@ -11,9 +11,9 @@ const TTS_MODELS = [
   ['speech-2.8-hd', 'HD (best quality)'],
 ];
 const LANGUAGES = ['auto', 'English', 'French', 'Spanish', 'German', 'Portuguese', 'Italian', 'Japanese', 'Chinese', 'Korean'];
-const READ_ALOUD = 'The quick brown fox jumps over the lazy dog. I am recording a sample so Omi-One can speak with my voice. It should sound natural, so I am talking at my normal speed, in a quiet room.';
+const READ_ALOUD = 'The quick brown fox jumps over the lazy dog. I am recording a sample so Omi can speak with my voice. It should sound natural, so I am talking at my normal speed, in a quiet room.';
 
-/* Settings → Voice: how Omi-One sounds, and cloning a voice from a recording. */
+/* Settings → Voice: how Omi sounds, and cloning a voice from a recording. */
 export default function VoiceTab() {
   const { prefs, save, msg } = usePrefs();
   const [testing, setTesting] = useState(false);
@@ -43,7 +43,7 @@ export default function VoiceTab() {
 
   return (
     <>
-      <Section title="Omi-One's voice" lead="Used when Omi-One speaks. A personality with its own voice uses that one instead. Needs a MiniMax key; without one, Windows' built-in voice is used.">
+      <Section title="Omi's voice" lead="Used when Omi speaks. A personality with its own voice uses that one instead. Needs a MiniMax key; without one, Windows' built-in voice is used.">
         <div className="settings-form">
           <label>
             <span>Voice</span>
@@ -76,7 +76,7 @@ export default function VoiceTab() {
               </select>
             </label>
             <label>
-              <span>Language Omi-One answers in</span>
+              <span>Language Omi answers in</span>
               <select id="voice-language" value={v.language} onChange={(e) => save({ voice: { language: e.target.value } })}>
                 {LANGUAGES.map((l) => <option key={l} value={l}>{l === 'auto' ? 'The one you write in' : l}</option>)}
               </select>
@@ -89,8 +89,8 @@ export default function VoiceTab() {
         <Switch
           id="voice-wake"
           on={v.wakeWord}
-          onChange={(on) => save({ voice: { wakeWord: on } }, on ? 'Listening for "Omi-One" again.' : 'The wake word is off; the microphone isn\'t used.')}
-          label='Wake word "Omi-One"'
+          onChange={(on) => save({ voice: { wakeWord: on } }, on ? 'Listening for "Omi" again.' : 'The wake word is off; the microphone isn\'t used.')}
+          label='Wake word "Omi"'
           hint="The Presence widget listens with Windows' offline recognizer. Nothing is sent anywhere until you say the wake word."
         />
         <Msg msg={msg} />
@@ -160,7 +160,7 @@ function CloneVoice({ clones, onChanged, current }) {
     fd.append('use', useNow ? 'yes' : 'no');
     try {
       const j = await api('/api/voices/clone', { method: 'POST', body: fd });
-      setMsg({ text: `"${j.name}" is ready${useNow ? ' and Omi-One now speaks with it' : ''}.${j.preview ? ` A preview was saved to ${j.preview}.` : ''}`, error: false });
+      setMsg({ text: `"${j.name}" is ready${useNow ? ' and Omi now speaks with it' : ''}.${j.preview ? ` A preview was saved to ${j.preview}.` : ''}`, error: false });
       setFile(null);
       setName('');
       onChanged();
@@ -178,7 +178,7 @@ function CloneVoice({ clones, onChanged, current }) {
   const tooShort = file && file.name === 'recording.webm' && seconds < 10;
 
   return (
-    <Section title="Clone a voice" lead="Record 10 seconds to 2 minutes of clear speech in a quiet room, or pick an mp3, m4a or wav file. MiniMax turns it into a voice Omi-One can speak with. It costs MiniMax credits, and MiniMax deletes a cloned voice that isn't used for 7 days.">
+    <Section title="Clone a voice" lead="Record 10 seconds to 2 minutes of clear speech in a quiet room, or pick an mp3, m4a or wav file. MiniMax turns it into a voice Omi can speak with. It costs MiniMax credits, and MiniMax deletes a cloned voice that isn't used for 7 days.">
       <form className="settings-form" onSubmit={submit}>
         <label><span>Name</span><input id="clone-name" required maxLength={60} value={name} onChange={(e) => setName(e.target.value)} placeholder="My voice" /></label>
         <div className="settings-clone__sample">
@@ -197,7 +197,7 @@ function CloneVoice({ clones, onChanged, current }) {
         </label>
         <label className="settings-form__check">
           <input id="clone-use" type="checkbox" checked={useNow} onChange={(e) => setUseNow(e.target.checked)} />
-          <span>Make it Omi-One's voice</span>
+          <span>Make it Omi's voice</span>
         </label>
         <div className="settings-modal__form-row">
           <button type="submit" className="settings-modal__save" disabled={busy || !consent || !name.trim() || !file || recording || tooShort}>

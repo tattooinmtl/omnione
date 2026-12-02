@@ -15,7 +15,7 @@ import './CodeEditor.css';
  *   [ ‹› CODE ]  PROJECT FILES                    + ▣ ↻        ← files view
  *
  * One button switches the pane between the open files (tabs + editor) and the
- * file explorer, so both fit in the same space. plan.md, when Omi-One has
+ * file explorer, so both fit in the same space. plan.md, when Omi has
  * written one, is always the first tab. Right-click a tab or a file for Save,
  * Save as, Rename, Move, Duplicate, Delete and the rest. Ctrl+S saves.
  *

@@ -17,7 +17,7 @@ export const checkUpdate = () => call('GET');
  * call should count on the server still being there. */
 export const startUpdate = () => call('POST');
 
-/* Said to Omi-One (after the wake word, or with the Presence page's mic):
+/* Said to Omi (after the wake word, or with the Presence page's mic):
  * is it the update command rather than a question? "update OmniOne",
  * "update yourself", "check for updates". Dictation writes the name a few
  * ways (Omni One, Omni 1, OmniOne, Omi). */

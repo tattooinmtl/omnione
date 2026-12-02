@@ -159,7 +159,7 @@ export default function PresenceView({ onClose, toast }) {
       arousal.current = Math.max(0.12, arousal.current * Math.exp(-dt / 6));
       face?.setParams(f);
       // The agent's voice shows on its mouth; the strip below is yours alone.
-      face?.setVoice(audio.mode === 'speaking' ? Math.min(1, audio.level * 1.6) : 0);
+      face?.setVoice(audio.mode === 'speaking' ? Math.min(1, audio.level * 1.6) : 0, audio.mode === 'speaking' ? audio.samples : null);
       face?.render(dt);
       if (audio.mode === 'listening') wave.setAudio(audio.samples, audio.level, 'listening');
       else wave.setAudio(null, 0, 'idle');
@@ -345,7 +345,7 @@ export default function PresenceView({ onClose, toast }) {
       <header className="presence__bar">
         <span className="presence__title">PRESENCE</span>
         <span className="presence__sep">/</span>
-        <span className="presence__name">OMI-ONE</span>
+        <span className="presence__name">OMI</span>
         <span className="presence__sep">/</span>
         <span className="presence__mood">{mood ? (dominant && dominant !== mood.label ? `${mood.label} · ${dominant}` : mood.label) : 'waking…'}</span>
         <span className="presence__spacer" />
@@ -584,7 +584,7 @@ export function PresenceOrb({ onClick }) {
       type="button"
       className={`shell__btn presence-orb ${beating ? 'is-beating' : ''}`}
       onClick={onClick}
-      title={mood ? `Presence — Omi-One is feeling ${mood.label}` : 'Presence — Omi-One'}
+      title={mood ? `Presence — Omi is feeling ${mood.label}` : 'Presence — Omi'}
     >
       <span key={pulse} className="presence-orb__dot" style={{ '--orb-hue': hue, '--orb-speed': `${2.6 - (mood?.energy ?? 0.7) * 1.6}s` }} />
       PRESENCE

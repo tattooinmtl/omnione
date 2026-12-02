@@ -101,7 +101,7 @@ export default function Splash() {
 
       <div className="splash__footer">
         <span>v{version}</span>
-        <span>HOME OF OMI-ONE</span>
+        <span>HOME OF OMI</span>
       </div>
     </div>
   );

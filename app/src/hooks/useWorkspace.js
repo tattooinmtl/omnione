@@ -12,7 +12,7 @@ import {
  *   active    the path of the tab in front
  *
  * Tabs hold real files: they are read from disk, saved to disk, and refreshed
- * when something else changes them (Omi-One, a build, another editor). A tab
+ * when something else changes them (Omi, a build, another editor). A tab
  * with unsaved edits is never overwritten; it is marked changedOnDisk instead.
  */
 
@@ -34,7 +34,7 @@ export default function useWorkspace({ toast } = {}) {
   tabsRef.current = tabs;
   const entriesRef = useRef(entries);
   entriesRef.current = entries;
-  const autoOpenRef = useRef(false); // open files Omi-One writes, while it runs
+  const autoOpenRef = useRef(false); // open files Omi writes, while it runs
   const toastRef = useRef(toast);
   toastRef.current = toast;
   const say = (msg, kind = 'info') => toastRef.current?.(msg, kind);
@@ -231,7 +231,7 @@ export default function useWorkspace({ toast } = {}) {
     return written;
   }, [putTab, refreshTree]);
 
-  /* While Omi-One runs, files it creates or changes open as tabs. */
+  /* While Omi runs, files it creates or changes open as tabs. */
   const setAutoOpen = useCallback((on) => { autoOpenRef.current = Boolean(on); }, []);
 
   // Something changed on disk: refresh the list, then each affected tab.

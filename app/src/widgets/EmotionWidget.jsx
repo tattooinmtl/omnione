@@ -4,7 +4,7 @@ import { EmotionRuntime, EMOTION_COLORS } from '../presence/emotionEngine.js';
 
 /* The emotion engine in its own floating window: the live readout and the
  * network the events run through, fed by every run (any window) and by
- * Omi-One's heartbeat. */
+ * Omi's heartbeat. */
 
 const hex = (n) => `#${(n || 0xffffff).toString(16).padStart(6, '0')}`;
 

@@ -58,7 +58,7 @@ registerTool({
     const stat = fs.statSync(abs);
     if (stat.isDirectory()) return { ok: false, error: `${p} is a directory. Use list_dir.` };
     // Whatever is read goes to the AI provider: keys stay on this PC.
-    if (isKeyFile(abs) || isKeyFile(fs.realpathSync(abs))) return { ok: false, error: `${p} holds keys or passwords. Omi-One never reads those: anything it reads is sent to the AI provider. Ask the user for the value you need instead (never the key itself).` };
+    if (isKeyFile(abs) || isKeyFile(fs.realpathSync(abs))) return { ok: false, error: `${p} holds keys or passwords. Omi never reads those: anything it reads is sent to the AI provider. Ask the user for the value you need instead (never the key itself).` };
     if (imageTypeOf(abs)) return { ok: false, error: `${p} is a picture. Use view_image to look at it.` };
     if (isDocument(abs)) {
       if (stat.size > MAX_DOC_BYTES) return { ok: false, error: `${p} is ${stat.size} bytes, over the ${MAX_DOC_BYTES} limit for documents.` };

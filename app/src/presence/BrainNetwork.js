@@ -1,4 +1,4 @@
-// The brain network: everything Omi-One has done, as neurons around a brain.
+// The brain network: everything Omi has done, as neurons around a brain.
 //
 //   brain ──► emotion ──► action (tool / skill) ──► conversation
 //

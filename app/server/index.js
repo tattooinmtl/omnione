@@ -207,7 +207,7 @@ app.get('/api/providers', (_req, res) => {
 });
 
 // --- settings --------------------------------------------------------------
-// Steps per task (Settings → AI): how long Omi-One may work on one task
+// Steps per task (Settings → AI): how long Omi may work on one task
 // before it stops, sums up and offers to continue.
 app.get('/api/settings/steps', (_req, res) => res.json({ maxSteps: getMaxSteps(), choices: STEP_CHOICES }));
 app.post('/api/settings/steps', (req, res) => {
@@ -366,7 +366,7 @@ app.post('/api/hooks/fire', async (req, res) => {
 });
 
 // --- workspace -------------------------------------------------------------
-// The one folder Omi-One's file tools can see and change. Set in Settings.
+// The one folder Omi's file tools can see and change. Set in Settings.
 app.get('/api/workspace', (_req, res) => {
   res.json({ root: getWorkspaceRoot(), isDefault: isDefaultWorkspace() });
 });
@@ -382,7 +382,7 @@ app.post('/api/workspace', (req, res) => {
 });
 
 // --- Doctor & fixes ------------------------------------------------------------
-// Omi-One prepares fixes (propose_fix); only these routes, called from the
+// Omi prepares fixes (propose_fix); only these routes, called from the
 // page when the user presses a button, change anything.
 app.get('/api/fixes', (_req, res) => res.json({ fixes: listFixes() }));
 
@@ -659,7 +659,7 @@ app.post('/api/btw', async (req, res) => {
 // --- attachments -------------------------------------------------------------
 
 // Files dropped or pasted into the chat. They are saved into the workspace's
-// attachments/ folder, so Omi-One can open them again later with read_file or
+// attachments/ folder, so Omi can open them again later with read_file or
 // view_image, and so the user can find them. The chat shrinks pictures before
 // sending, so the 25 MB cap is mostly for PDFs and spreadsheets.
 const attachUpload = multer({
@@ -1247,7 +1247,7 @@ app.get('/api/live', (req, res) => {
 });
 
 // Always-listening voice input for the Presence widget: Windows' offline
-// recognizer, wake word "Omi-One". Runs only while someone is connected.
+// recognizer, wake word "Omi". Runs only while someone is connected.
 app.get('/api/listen', (req, res) => {
   res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
   res.setHeader('Cache-Control', 'no-cache, no-transform');
@@ -1462,7 +1462,7 @@ app.delete('/api/voices/:id', (req, res) => {
 });
 
 // Pictures, sound and video from the workspace, for the chat to show what
-// Omi-One made. Media types only: this isn't a general file server.
+// Omi made. Media types only: this isn't a general file server.
 const MEDIA_TYPES = {
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp',
   '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.m4a': 'audio/mp4', '.ogg': 'audio/ogg', '.webm': 'video/webm',
@@ -1603,7 +1603,7 @@ const isMain = process.argv[1]
   && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 
 if (isMain && desktopExe() && await isElevated()) {
-  // OmniOne.exe never runs as administrator, so nothing Omi-One does can
+  // OmniOne.exe never runs as administrator, so nothing Omi does can
   // touch Windows' own files. The exe checks too; this is the second lock.
   console.error('[omnione] refusing to run as administrator. Start OmniOne normally.');
   process.exit(3);

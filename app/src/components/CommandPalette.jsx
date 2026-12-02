@@ -12,7 +12,7 @@ import './CommandPalette.css';
 
 export const STATIC_COMMANDS = [
   { trigger: 'help',     description: 'Show keyboard shortcuts and the full command list',     run: (api) => api.runHelp() },
-  { trigger: 'btw',      description: 'Ask a quick side question, even while Omi-One is working', run: () => {} },
+  { trigger: 'btw',      description: 'Ask a quick side question, even while Omi is working', run: () => {} },
   { trigger: 'skills',   description: 'Open the skills list (arrow-key navigator)',            run: (api) => api.openSkills() },
   { trigger: 'drafts',   description: 'Review skills the agent proposed from its own sessions', run: (api) => api.openDrafts() },
   { trigger: 'save',     description: 'Save the current project as a JSON file',               run: (api) => api.saveProject() },
@@ -31,7 +31,7 @@ export const STATIC_COMMANDS = [
  *   { kind: 'skill', name }      — /run <skill>
  *   { kind: 'unknown', name }    — looks like a command, but there is no such command
  * Every chat box runs this before anything reaches the agent, so a command
- * is never sent to Omi-One as a task. (/btw is handled by its caller.) */
+ * is never sent to Omi as a task. (/btw is handled by its caller.) */
 export function parseCommand(text, custom = []) {
   const m = String(text || '').trim().match(/^\/([a-z0-9][\w-]*)(?:\s+([\s\S]*))?$/i);
   if (!m) return null;

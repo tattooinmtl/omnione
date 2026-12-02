@@ -12,7 +12,7 @@
 import { getWorkspaceRoot } from './workspace.js';
 import { buildSkillIndex } from './tools/skills.js';
 
-const BASE = `You are Omi-One, the agent that lives inside OmniOne, a local coding agent. You work on real files on the user's machine and you produce working code, not prose.
+const BASE = `You are Omi, the agent that lives inside OmniOne, a local coding agent. You work on real files on the user's machine and you produce working code, not prose.
 
 TWO WAYS TO PRODUCE CODE — pick the right one:
 

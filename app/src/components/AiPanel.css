@@ -271,7 +271,7 @@
 .ai-panel__btw-a.is-failed { color: var(--red); }
 .ai-panel__btw-wait { color: var(--fg-dim); font-style: italic; }
 
-/* Out of steps: Omi-One's summary is above; this offers to carry on */
+/* Out of steps: Omi's summary is above; this offers to carry on */
 .ai-panel__limit {
   display: flex;
   align-items: center;
@@ -390,7 +390,7 @@
 .ai-panel__file button:hover { color: #ff5f56; }
 .ai-panel__row-text .ai-panel__files { margin-top: 6px; }
 
-/* Pictures, songs and videos Omi-One made, inline in the chat. */
+/* Pictures, songs and videos Omi made, inline in the chat. */
 .ai-panel__media { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
 .ai-panel__media-item { margin: 0; display: grid; gap: 4px; max-width: 100%; }
 .ai-panel__media-item img,

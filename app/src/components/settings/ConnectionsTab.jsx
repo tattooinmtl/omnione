@@ -5,7 +5,7 @@ import { api, Msg, Section, Switch } from './shared.jsx';
 // connect are planned.
 const PLANNED = [
   ['GitHub', 'Repos, issues and pull requests. Free: a token you create on GitHub.'],
-  ['Telegram', 'Chat with Omi-One from your phone, answer approvals, get scheduled results. Free: a bot you make in two minutes.'],
+  ['Telegram', 'Chat with Omi from your phone, answer approvals, get scheduled results. Free: a bot you make in two minutes.'],
   ['Discord', 'The same, in a Discord server or DM. Free.'],
 ];
 
@@ -78,7 +78,7 @@ export default function ConnectionsTab() {
 
       <Section
         title="MCP servers"
-        lead="Programs that give Omi-One more tools, such as Blender. Looking around runs freely; anything that changes something asks you first, and running code always asks."
+        lead="Programs that give Omi more tools, such as Blender. Looking around runs freely; anything that changes something asks you first, and running code always asks."
       >
         {!data ? <Msg msg={msg} /> : (
           <>
@@ -159,7 +159,7 @@ export default function ConnectionsTab() {
   );
 }
 
-/* Vercel: paste a token once; Omi-One can then list, deploy and promote. */
+/* Vercel: paste a token once; Omi can then list, deploy and promote. */
 function VercelCard() {
   const [st, setSt] = useState(null);
   const [token, setToken] = useState('');
@@ -176,14 +176,14 @@ function VercelCard() {
       const j = await api('/api/connections/vercel', { method: 'POST', body: { token: token.trim() } });
       setSt(j);
       setToken('');
-      setMsg({ text: `Connected as ${j.user}. Ask Omi-One: “deploy my-site to Vercel”.`, error: false });
+      setMsg({ text: `Connected as ${j.user}. Ask Omi: “deploy my-site to Vercel”.`, error: false });
     } catch (err) { setMsg({ text: err.message, error: true }); } finally { setBusy(false); }
   };
   const pickTeam = async (e) => {
     try {
       const j = await api('/api/connections/vercel/team', { method: 'POST', body: { teamId: e.target.value || null } });
       setSt((cur) => ({ ...cur, ...j }));
-      setMsg({ text: e.target.value ? 'Omi-One now works in that team.' : 'Omi-One now works in your personal account.', error: false });
+      setMsg({ text: e.target.value ? 'Omi now works in that team.' : 'Omi now works in your personal account.', error: false });
     } catch (err) { setMsg({ text: err.message, error: true }); }
   };
   const disconnect = async () => {
@@ -193,7 +193,7 @@ function VercelCard() {
   return (
     <Section
       title="Vercel"
-      lead="Lets Omi-One put a site from its folder online, check builds and read their logs. Deploying and going live always ask you first. Free: it uses a token from your Vercel account."
+      lead="Lets Omi put a site from its folder online, check builds and read their logs. Deploying and going live always ask you first. Free: it uses a token from your Vercel account."
     >
       {!st ? null : st.connected ? (
         <div className="settings-form">
@@ -208,7 +208,7 @@ function VercelCard() {
           </ul>
           {st.teams?.length > 0 && (
             <label>
-              <span>Account Omi-One works in</span>
+              <span>Account Omi works in</span>
               <select id="vercel-team" value={st.teamId || ''} onChange={pickTeam}>
                 <option value="">Personal account</option>
                 {st.teams.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
@@ -237,7 +237,7 @@ function VercelCard() {
   );
 }
 
-/* Website chat: Omi-One answers in your chat room on the website, so you can
+/* Website chat: Omi answers in your chat room on the website, so you can
  * talk to it from your phone. */
 function WebchatCard() {
   const [st, setSt] = useState(null);
@@ -263,7 +263,7 @@ function WebchatCard() {
   return (
     <Section
       title="Website chat"
-      lead="Talk to Omi-One from your phone: sign in on the OmniOne website and open Chat. Messages, photos, videos and files come here, Omi-One answers on this PC and the reply appears on your phone. This PC has to be on with OmniOne open."
+      lead="Talk to Omi from your phone: sign in on the OmniOne website and open Chat. Messages, photos, videos and files come here, Omi answers on this PC and the reply appears on your phone. This PC has to be on with OmniOne open."
     >
       {!st.connected ? (
         <p className="settings-modal__note">Connect OmniOne to your account first (account menu, bottom left).</p>
@@ -295,7 +295,7 @@ function WebchatCard() {
             </label>
           </form>
           <p className="settings-modal__note">
-            When Omi-One needs permission (a command, a paid tool, publishing) the phone shows it; allowing needs this PIN, denying doesn't. Five wrong tries lock phone approvals for 15 minutes. You can always answer on this PC instead. The PIN is stored on the website only as a hash.
+            When Omi needs permission (a command, a paid tool, publishing) the phone shows it; allowing needs this PIN, denying doesn't. Five wrong tries lock phone approvals for 15 minutes. You can always answer on this PC instead. The PIN is stored on the website only as a hash.
           </p>
         </div>
       )}

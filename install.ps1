@@ -11,7 +11,7 @@
 # starts. It reads manifest.json from the latest commit of the distribution
 # repo and downloads only the files that changed.
 #
-# Your settings, keys, Omi-One's memory and your chats are never touched.
+# Your settings, keys, Omi's memory and your chats are never touched.
 # Everything runs inside one script block that ends with `return`, never
 # `exit`: run through `irm | iex`, `exit` would close your PowerShell window.
 
@@ -59,7 +59,7 @@
                 $lnk.Arguments = ''
                 $lnk.WorkingDirectory = $AppDir
                 $lnk.IconLocation = "$Exe,0"
-                $lnk.Description = 'OmniOne - home of Omi-One'
+                $lnk.Description = 'OmniOne - home of Omi'
                 $lnk.Save()
                 $added += $place.Name
             } catch { }
@@ -264,7 +264,7 @@
 
     Write-Host ''
     Say "OmniOne $label is installed." Green
-    Say 'It opens in its own window, lives in the system tray (Omi-One''s face, bottom right)'
+    Say 'It opens in its own window, lives in the system tray (Omi''s face, bottom right)'
     Say 'and keeps itself up to date. Start it any time from the Start menu: OmniOne.'
     Say 'To use the website features, connect your account from the account menu in OmniOne.'
     Write-Host ''

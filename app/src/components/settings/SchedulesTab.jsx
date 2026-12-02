@@ -18,7 +18,7 @@ const EXAMPLES = [
 ];
 const blank = () => ({ title: '', prompt: '', kind: 'daily', time: '08:00', weekday: 1, day: 1, everyMin: 180, at: '' });
 
-/* Settings → Schedules: tasks Omi-One runs on its own, and their results. */
+/* Settings → Schedules: tasks Omi runs on its own, and their results. */
 export default function SchedulesTab() {
   const [data, setData] = useState(null);
   const [form, setForm] = useState(null);
@@ -61,7 +61,7 @@ export default function SchedulesTab() {
     <>
       <Section
         title="Scheduled tasks"
-        lead="Things Omi-One does on its own at set times. Each run is a fresh conversation in the same safe mode as its heartbeat: it can read, search the web and edit its folder, but commands and paid tools wait for you in the inbox. Tasks run only while OmniOne is open (it can start with Windows: see App). You can also just ask Omi-One: “every weekday at 8, …”."
+        lead="Things Omi does on its own at set times. Each run is a fresh conversation in the same safe mode as its heartbeat: it can read, search the web and edit its folder, but commands and paid tools wait for you in the inbox. Tasks run only while OmniOne is open (it can start with Windows: see App). You can also just ask Omi: “every weekday at 8, …”."
       >
         {data.tasks.length === 0 && !form && <p className="settings-modal__note">No scheduled tasks yet.</p>}
         <ul className="settings-list">
@@ -90,7 +90,7 @@ export default function SchedulesTab() {
         ) : (
           <form className="settings-form" onSubmit={submit}>
             <label><span>Name</span><input id="sched-title" maxLength={80} value={form.title} onChange={set('title')} placeholder="Morning news" /></label>
-            <label><span>What Omi-One should do</span><textarea id="sched-prompt" required rows={4} maxLength={4000} value={form.prompt} onChange={set('prompt')} placeholder="Write it as a full instruction: the run doesn't see this chat." /></label>
+            <label><span>What Omi should do</span><textarea id="sched-prompt" required rows={4} maxLength={4000} value={form.prompt} onChange={set('prompt')} placeholder="Write it as a full instruction: the run doesn't see this chat." /></label>
             <div className="settings-form__row">
               <label><span>How often</span><select id="sched-kind" value={form.kind} onChange={set('kind')}>{KINDS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>
               {['daily', 'weekdays', 'weekly', 'monthly'].includes(form.kind) && <label><span>Time</span><input id="sched-time" type="time" required value={form.time} onChange={set('time')} /></label>}

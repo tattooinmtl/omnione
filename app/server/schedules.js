@@ -145,7 +145,7 @@ export function getSchedule(id) {
 
 export function addSchedule({ title, prompt, schedule, maxTurns, enabled = true }, now = Date.now()) {
   const p = String(prompt || '').trim();
-  if (!p) throw new Error('Say what Omi-One should do (prompt).');
+  if (!p) throw new Error('Say what Omi should do (prompt).');
   if (p.length > 4000) throw new Error('The prompt is over 4000 characters.');
   const sched = normalizeSchedule(schedule);
   const next = nextRun(sched, now);

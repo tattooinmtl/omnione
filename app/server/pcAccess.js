@@ -1,6 +1,6 @@
 // Whole-PC access rules.
 //
-// Omi-One may READ anywhere on the PC, so a doctor scan can follow a problem
+// Omi may READ anywhere on the PC, so a doctor scan can follow a problem
 // wherever it leads, with one exception: secrets. Whatever it reads is sent
 // to the AI provider, so passwords, keys, tokens, browser logins and the like
 // are never read, listed as readable, or searched.
@@ -97,11 +97,11 @@ export class AccessError extends Error {
 export function resolveReadable(input) {
   if (!input || typeof input !== 'string') throw new AccessError('A full path is required, like C:\\Users\\you\\project.');
   const expanded = input.replace(/%([^%]+)%/g, (m, v) => process.env[v] ?? m).replace(/^~(?=$|[\\/])/, os.homedir());
-  if (!path.isAbsolute(expanded)) throw new AccessError(`Use a full path (got "${input}"). For files in Omi-One's folder, use read_file.`);
+  if (!path.isAbsolute(expanded)) throw new AccessError(`Use a full path (got "${input}"). For files in Omi's folder, use read_file.`);
   const asGiven = path.resolve(expanded);
   let abs = asGiven;
   try { abs = fs.realpathSync.native(asGiven); } catch { /* doesn't exist: checked by the caller */ }
-  if (isSecretPath(asGiven) || isSecretPath(abs)) throw new AccessError(`${abs} holds secrets (passwords, keys or logins). Omi-One never reads those: anything it reads is sent to the AI provider.`);
+  if (isSecretPath(asGiven) || isSecretPath(abs)) throw new AccessError(`${abs} holds secrets (passwords, keys or logins). Omi never reads those: anything it reads is sent to the AI provider.`);
   return abs;
 }
 

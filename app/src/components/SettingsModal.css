@@ -180,7 +180,7 @@
 .cap-table .muted { color: var(--fg-dim); }
 .cap-table tr.is-active td { background: rgba(95, 168, 255, 0.08); color: var(--blue-2); }
 
-/* Omi-One's folder */
+/* Omi's folder */
 .settings-modal__section { margin: 4px 0 8px; }
 .settings-modal__section .hint { margin-bottom: 12px; }
 .settings-modal__ws-current {
@@ -285,7 +285,7 @@
   cursor: pointer;
 }
 
-/* What Omi-One may do on the PC */
+/* What Omi may do on the PC */
 .settings-modal__rules { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
 .settings-modal__rules li {
   font-size: 13px;

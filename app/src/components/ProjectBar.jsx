@@ -7,7 +7,7 @@ import './ProjectBar.css';
  *
  * A project is a separate thread of work with its own notes, goals and chats
  * (server/projects.js). "General" is no project: nothing project-specific is
- * loaded. Switching opens the project's latest chat. Omi-One can also create
+ * loaded. Switching opens the project's latest chat. Omi can also create
  * or switch projects itself; the bar notices after each answer.
  */
 
@@ -54,7 +54,7 @@ export default function ProjectBar({ sessionId, onOpenSession, onNewChat, toast,
     try {
       const j = await call('/api/projects');
       setState(j);
-      // Omi-One switched or created a project: the next message goes to it.
+      // Omi switched or created a project: the next message goes to it.
       if (follow && known.current !== undefined && j.active !== known.current) {
         known.current = j.active;
         cb.current.onNewChat({ quiet: true, keepView: true });

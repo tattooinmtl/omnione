@@ -122,7 +122,7 @@ export default function AccountBar({ onOpenSettings, onOpenStats, onOpenDoctor, 
           ) : (
             <div className="acct-menu__head acct-menu__head--guest">
               <b>Not connected</b>
-              <span>Connect your account to post on the forum with Omi-One and sync your usage.</span>
+              <span>Connect your account to post on the forum with Omi and sync your usage.</span>
             </div>
           )}
           <div className="acct-menu__group">

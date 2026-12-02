@@ -98,7 +98,7 @@ export default function StatsView({ onClose, account }) {
         {data && (
           <>
             {empty && (
-              <p className="stats__empty">Nothing counted in the last {days} days yet. Talk to Omi-One and this fills in: tokens, tools, the heartbeat, mood.</p>
+              <p className="stats__empty">Nothing counted in the last {days} days yet. Talk to Omi and this fills in: tokens, tools, the heartbeat, mood.</p>
             )}
 
             <div className="st-tiles">
@@ -136,7 +136,7 @@ export default function StatsView({ onClose, account }) {
             </Section>
 
             <div className="st-grid">
-              <Section id="heartbeat" title="Heartbeat" subtitle="Tokens Omi-One spent on its own time.">
+              <Section id="heartbeat" title="Heartbeat" subtitle="Tokens Omi spent on its own time.">
                 <LineChart title="Heartbeat tokens per day" labels={labels} height={170} series={[{ key: 'hb', label: 'Heartbeat tokens', color: C.orange, values: col('heartbeatTokens') }]} />
               </Section>
 
@@ -153,7 +153,7 @@ export default function StatsView({ onClose, account }) {
               </Section>
             </div>
 
-            <Section id="tools" title="Tools" subtitle="Every tool Omi-One ran, and the ones that failed.">
+            <Section id="tools" title="Tools" subtitle="Every tool Omi ran, and the ones that failed.">
               <div className="st-grid">
                 <div>
                   <h4 className="st-sub">Calls per day</h4>
@@ -196,7 +196,7 @@ export default function StatsView({ onClose, account }) {
                 />
               </Section>
 
-              <Section id="mood" title="Mood" subtitle="Omi-One’s average valence (−1 to 1) and energy (0 to 1) per day.">
+              <Section id="mood" title="Mood" subtitle="Omi’s average valence (−1 to 1) and energy (0 to 1) per day.">
                 <LineChart
                   title="Mood per day"
                   labels={labels}

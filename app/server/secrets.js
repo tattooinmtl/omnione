@@ -68,7 +68,7 @@ export function getActiveSettings() {
   return s.active || { provider: 'minimax', model: '' };
 }
 
-/* How many steps (model turns) one task may take before Omi-One stops,
+/* How many steps (model turns) one task may take before Omi stops,
  * sums up and offers to continue. Settings → AI. */
 export const STEP_CHOICES = [25, 50, 100, 200, 300, 500];
 export const DEFAULT_MAX_STEPS = 100;

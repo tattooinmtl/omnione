@@ -1,4 +1,4 @@
-// The live camera: Omi-One can see what's in front of a camera, one picture
+// The live camera: Omi can see what's in front of a camera, one picture
 // at a time, only while the user has the camera switched on.
 //
 // Two kinds of source:

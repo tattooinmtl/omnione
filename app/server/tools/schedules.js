@@ -1,4 +1,4 @@
-// Scheduled tasks, for Omi-One: "remind me / check / summarise X every …".
+// Scheduled tasks, for Omi: "remind me / check / summarise X every …".
 //
 // Adding or removing one changes what runs on its own later, so both ask the
 // user first ('execute'), and a scheduled run (autonomous mode) can never

@@ -15,7 +15,7 @@ const EXAMPLE = `# How to work with me
 
 const blankCommand = () => ({ name: '', description: '', prompt: '' });
 
-/* Settings → Agent: how Omi-One works. Instructions it always follows (like a
+/* Settings → Agent: how Omi works. Instructions it always follows (like a
  * CLAUDE.md), the project's AGENTS.md/CLAUDE.md, custom /commands, its own
  * time (the heartbeat), and the values that tune a run. */
 export default function AgentTab() {
@@ -46,7 +46,7 @@ export default function AgentTab() {
     } catch (e) { setMsg({ text: e.message, error: true }); }
   };
   const beatNow = async () => {
-    setMsg({ text: 'Waking Omi-One up…', error: false });
+    setMsg({ text: 'Waking Omi up…', error: false });
     try {
       const r = await api('/api/mind/beat', { method: 'POST' });
       setMsg(r.skipped ? { text: `It didn't wake up: ${r.skipped}.`, error: true } : { text: `Done: ${r.toolCalls ?? 0} actions, ${(r.tokens ?? 0).toLocaleString()} tokens. See its journal in Presence.`, error: false });
@@ -74,13 +74,13 @@ export default function AgentTab() {
 
   return (
     <>
-      <Section title="Omi-One's own time (heartbeat)" lead="When you're not using it, Omi-One wakes up now and then to work on its goals, reflect and tidy its notes. It can't run commands or spend credits on its own; those wait in the inbox for you.">
+      <Section title="Omi's own time (heartbeat)" lead="When you're not using it, Omi wakes up now and then to work on its goals, reflect and tidy its notes. It can't run commands or spend credits on its own; those wait in the inbox for you.">
         {hb && (
           <>
             <Switch
               id="agent-heartbeat"
               on={hb.enabled}
-              onChange={(on) => setBeat({ enabled: on }, on ? `Heartbeat on: every ${hb.intervalMin} minutes while you're away.` : 'Heartbeat off: Omi-One only acts when you ask.')}
+              onChange={(on) => setBeat({ enabled: on }, on ? `Heartbeat on: every ${hb.intervalMin} minutes while you're away.` : 'Heartbeat off: Omi only acts when you ask.')}
               label={hb.enabled ? 'Heartbeat on' : 'Heartbeat off'}
               hint={`${hb.beats || 0} wake-ups so far · last ${ago(hb.lastBeat)} · today ${((hb.budget?.cap || 0) - (hb.budget?.remaining || 0)).toLocaleString()} of ${(hb.budget?.cap || 0).toLocaleString()} tokens`}
             />
@@ -111,7 +111,7 @@ export default function AgentTab() {
       <Section title="Instructions" lead="Written once, read at the start of every message, in every conversation: who you are, how you like answers, rules for your projects. Like custom instructions on Claude.ai, or a CLAUDE.md. Personalities and SOUL.md still apply; these come on top.">
         <textarea id="agent-instructions" className="settings-form__code" rows={10} maxLength={data.maxInstructions} value={text} onChange={(e) => setText(e.target.value)} placeholder={EXAMPLE} spellCheck={false} />
         <div className="settings-modal__form-row">
-          <button type="button" className="settings-modal__save" onClick={() => save({ instructions: text }, 'Saved. Omi-One follows them from your next message.')} disabled={!dirty}>Save instructions</button>
+          <button type="button" className="settings-modal__save" onClick={() => save({ instructions: text }, 'Saved. Omi follows them from your next message.')} disabled={!dirty}>Save instructions</button>
           {dirty && <button type="button" className="settings-modal__ghost" onClick={() => setText(a.instructions || '')}>Undo changes</button>}
           {!text && <button type="button" className="settings-modal__ghost" onClick={() => setText(EXAMPLE)}>Start from an example</button>}
           <span className="settings-modal__note">{text.length.toLocaleString()} / {data.maxInstructions.toLocaleString()} characters</span>
@@ -122,14 +122,14 @@ export default function AgentTab() {
         <Switch
           id="agent-project-files"
           on={a.readProjectFiles !== false}
-          onChange={(on) => save({ readProjectFiles: on }, on ? 'Omi-One reads them from your next message.' : 'Project files are ignored.')}
+          onChange={(on) => save({ readProjectFiles: on }, on ? 'Omi reads them from your next message.' : 'Project files are ignored.')}
           label={`Read ${data.projectFileNames.join(', ')} from the project folder`}
-          hint="The way Claude Code reads CLAUDE.md: put one in a project to tell Omi-One how that project works (commands, conventions, what not to touch)."
+          hint="The way Claude Code reads CLAUDE.md: put one in a project to tell Omi how that project works (commands, conventions, what not to touch)."
         />
         <p className="settings-modal__note">
           {data.projectFiles.length
             ? `Found in the open project: ${data.projectFiles.map((f) => `${f.name} (${(f.bytes / 1024).toFixed(1)} KB)`).join(', ')}.`
-            : 'None in the open project folder yet. Ask Omi-One: “write an AGENTS.md for this project”.'}
+            : 'None in the open project folder yet. Ask Omi: “write an AGENTS.md for this project”.'}
         </p>
       </Section>
 
@@ -188,7 +188,7 @@ export default function AgentTab() {
               </select>
             </label>
           </div>
-          <Switch id="agent-reflect" on={a.autoReflect} onChange={(on) => save({ autoReflect: on })} label="Learn skills from big tasks" hint="After a task with many steps, Omi-One proposes reusable skills; you approve them under /drafts." />
+          <Switch id="agent-reflect" on={a.autoReflect} onChange={(on) => save({ autoReflect: on })} label="Learn skills from big tasks" hint="After a task with many steps, Omi proposes reusable skills; you approve them under /drafts." />
           {a.autoReflect && (
             <label><span>A big task is one with at least</span>
               <select id="agent-reflect-min" value={a.reflectMinTools} onChange={(e) => num('reflectMinTools', e.target.value)}>

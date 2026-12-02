@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api, Msg, Section, Switch } from './shared.jsx';
 
-/* Settings → Camera: which camera Omi-One sees through, a test picture, and
+/* Settings → Camera: which camera Omi sees through, a test picture, and
  * the on/off switch (the same one as the camera button in the chat). */
 export default function CameraTab() {
   const [st, setSt] = useState(null);
@@ -44,7 +44,7 @@ export default function CameraTab() {
       const r = await fetch(`/api/camera/frame?test=1&t=${Date.now()}`);
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || `status ${r.status}`);
       setTest(URL.createObjectURL(await r.blob()));
-      setMsg({ text: 'That is what Omi-One will see.', error: false });
+      setMsg({ text: 'That is what Omi will see.', error: false });
     } catch (e) { setTest(null); setMsg({ text: e.message, error: true }); } finally { setBusy(''); }
   };
 
@@ -55,7 +55,7 @@ export default function CameraTab() {
     <>
       <Section
         title="Live camera"
-        lead="When the camera is on, every message you send (typed or spoken) takes one picture with it, so you can ask “what is this?” or “does this look right?”. Nothing is recorded in between. A red dot shows while it is on, and it is never used when Omi-One works on its own."
+        lead="When the camera is on, every message you send (typed or spoken) takes one picture with it, so you can ask “what is this?” or “does this look right?”. Nothing is recorded in between. A red dot shows while it is on, and it is never used when Omi works on its own."
       >
         <Switch
           id="camera-on"

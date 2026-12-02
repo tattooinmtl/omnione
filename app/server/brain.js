@@ -1,4 +1,4 @@
-// The brain: what Omi-One has done, as a network.
+// The brain: what Omi has done, as a network.
 //
 // One neuron per conversation it has had, linked to the brain at the centre
 // and to every tool it called and skill it loaded in that conversation; one

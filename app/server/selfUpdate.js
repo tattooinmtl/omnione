@@ -80,7 +80,7 @@ export async function checkForUpdate() {
   let message;
   if (!newer) message = `OmniOne is already up to date (v${installed.version}).`;
   else if (!canUpdate) message = `OmniOne v${latest.version} is available (you have v${installed.version}). Update from the OmniOne app: this window isn’t running in it.`;
-  else message = `OmniOne v${latest.version} is available (you have v${installed.version}). Updating restarts OmniOne and stops anything Omi-One is doing.`;
+  else message = `OmniOne v${latest.version} is available (you have v${installed.version}). Updating restarts OmniOne and stops anything Omi is doing.`;
   return { installed, latest, newer, canUpdate, message };
 }
 

@@ -51,7 +51,7 @@ export default function ApprovalModal({ request, onDecide }) {
             </span>
             <div>
               <div className="approval__admin-kicker">Administrator access requested</div>
-              <h3 id="approval-title">Omi-One wants to run a command as administrator</h3>
+              <h3 id="approval-title">Omi wants to run a command as administrator</h3>
             </div>
           </header>
           <div className="approval__body">
@@ -152,7 +152,7 @@ export function Preview({ preview }) {
     return (
       <>
         <div className="approval__label">
-          Open a page on <code>{preview.host}</code> with an address Omi-One put together. Data in it reaches that site.
+          Open a page on <code>{preview.host}</code> with an address Omi put together. Data in it reaches that site.
         </div>
         <pre className="approval__code">{preview.url}</pre>
         <div className="approval__label">"Allow for this session" allows every page on {preview.host}.</div>

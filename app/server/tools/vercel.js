@@ -1,4 +1,4 @@
-// Vercel tools for Omi-One. Looking (projects, deployments, logs) runs
+// Vercel tools for Omi. Looking (projects, deployments, logs) runs
 // freely; deploying, redeploying and promoting publish something on the web,
 // so they always ask the user first and never run on their own (heartbeat,
 // scheduled tasks).

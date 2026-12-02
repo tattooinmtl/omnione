@@ -1,7 +1,7 @@
-// Fixes: changes outside Omi-One's folder, prepared by Omi-One and held
+// Fixes: changes outside Omi's folder, prepared by Omi and held
 // until you accept them.
 //
-// The doctor finds a problem; Omi-One prepares a fix with propose_fix. The
+// The doctor finds a problem; Omi prepares a fix with propose_fix. The
 // fix is only a plan, saved in .gwn-fixes/: nothing on the PC changes. You
 // read it in Doctor & fixes and press Apply (or Reject). Applying runs the
 // steps in order, keeps a backup of everything it changes, and stops at the

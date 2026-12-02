@@ -1,4 +1,4 @@
-// Files the user hands to Omi-One: pictures, PDFs, Word and Excel documents.
+// Files the user hands to Omi: pictures, PDFs, Word and Excel documents.
 //
 // Pictures go to the model as pictures (every provider OmniOne talks to can
 // see them on its current models). Documents are turned into text here,

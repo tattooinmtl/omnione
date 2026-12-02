@@ -11,7 +11,7 @@ const SCRIPT = `
 Add-Type -AssemblyName System.Windows.Forms
 $owner = New-Object System.Windows.Forms.Form -Property @{ TopMost = $true; ShowInTaskbar = $false }
 $d = New-Object System.Windows.Forms.FolderBrowserDialog
-$d.Description = 'Choose the folder Omi-One can search, read and change'
+$d.Description = 'Choose the folder Omi can search, read and change'
 $d.ShowNewFolderButton = $true
 if ($env:OMNI_PICK_START -and (Test-Path -LiteralPath $env:OMNI_PICK_START)) { $d.SelectedPath = $env:OMNI_PICK_START }
 if ($d.ShowDialog($owner) -eq 'OK') { [Console]::Out.Write($d.SelectedPath) }

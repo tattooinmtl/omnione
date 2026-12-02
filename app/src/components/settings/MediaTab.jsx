@@ -15,11 +15,11 @@ export default function MediaTab() {
 
   return (
     <>
-      <Section title="What Omi-One can make" lead="All of these use your MiniMax key and cost credits per item, so Omi-One asks before each one. Ask in the chat: “draw a logo for…”, “make a 30-second song about…”, “make a 6-second video of…”.">
+      <Section title="What Omi can make" lead="All of these use your MiniMax key and cost credits per item, so Omi asks before each one. Ask in the chat: “draw a logo for…”, “make a 30-second song about…”, “make a 6-second video of…”.">
         <ul className="settings-modal__rules">
           <li className="is-yes"><b>Pictures</b>: from a description, up to 4 at a time. Give it a photo of a person to keep their face.</li>
           <li className="is-yes"><b>Picture edits</b> (“remove the background”, “make it night”): need an OpenAI key, added in the AI tab.</li>
-          <li className="is-yes"><b>Songs and instrumentals</b>: with your lyrics, or Omi-One writes them.</li>
+          <li className="is-yes"><b>Songs and instrumentals</b>: with your lyrics, or Omi writes them.</li>
           <li className="is-yes"><b>Video</b>: 4 to 15 seconds, up to 2K.</li>
           <li className="is-yes"><b>Narration</b>: any text read aloud, in any voice including cloned ones.</li>
         </ul>

@@ -1,9 +1,9 @@
 {
  "app": "omnione",
- "version": "0.16.2",
- "build": "c317446ce95d",
- "commit": "a4266d73747f",
- "date": "2026-10-27T11:32:54-04:00",
+ "version": "0.17.0",
+ "build": "0e9bf6ebccad",
+ "commit": "7d2c2274e368",
+ "date": "2026-12-02T16:50:42-05:00",
  "setup": {
   "version": "1.2",
   "source": "897d6f692aa4"
@@ -16,12 +16,12 @@
   },
   {
    "p": "bin/OmniOne.exe",
-   "h": "cdf6aa789b0d67f67dcaa85bd1f72107c5a235fed55b4eebf94b2a54f3f2b971",
+   "h": "9e613587aacdf143783db5291a09b98eb0dc61206a9d1d81e7bf9bcb81765a67",
    "s": 7725568
   },
   {
    "p": "build.json",
-   "h": "a8a11bc663eaf281a97154ddb377709e8375fe714cfdf87343999d9f662dd84f",
+   "h": "33fe1eae01234b04816ccb3226b3ffca95f053235a069af860049fbfb8141d4c",
    "s": 121
   },
   {
@@ -46,17 +46,17 @@
   },
   {
    "p": "mind/SOUL.md",
-   "h": "cc8c58794fa878d53e5798c41564797cae7e9848b7fb77717910448102fda4bd",
-   "s": 1209
+   "h": "198fdb32ebed34b25b95699e78379041645efc7773d644b22690d78453dcf44d",
+   "s": 1262
   },
   {
    "p": "package-lock.json",
-   "h": "6f64721808c1a32b1cdf60969b3963ea970b62d7c68be61c6831155b31b86bd2",
+   "h": "24c8bf315e03dd697093531ece5e9b54d26755c534680ba2d71ac280d9be1091",
    "s": 183977
   },
   {
    "p": "package.json",
-   "h": "de54dfb69ac12b348241104f0c412f254bdf16bb79d134a4947a52c936a51791",
+   "h": "3d13a8d60abcd8364434c346fc91226b607dce6870c9ed8ee27ed399713db5be",
    "s": 1426
   },
   {
@@ -76,8 +76,8 @@
   },
   {
    "p": "server/agent.js",
-   "h": "93d84741f3fbfd1490d9902359aabe428e3c8cb71c44ee17d3a9ee1e288d57b1",
-   "s": 30744
+   "h": "989ecc9201dd072774e7a4574f5f06d1bfa370fb2e1a1e2128d8c976c159e2ad",
+   "s": 30736
   },
   {
    "p": "server/agentConfig.js",
@@ -91,8 +91,8 @@
   },
   {
    "p": "server/attachments.js",
-   "h": "bdd26e353bbc152366962a77cd17e8c2de70bcc89c11691a75a2cdfe87f36bfb",
-   "s": 4766
+   "h": "6ff4ec8fb65e5429c4d1d6ed10e011984eb25b188f71dd0781d3d5e6b691195e",
+   "s": 4762
   },
   {
    "p": "server/auth.js",
@@ -126,18 +126,18 @@
   },
   {
    "p": "server/brain.js",
-   "h": "84b568fcdaba166aea25b1a5c97777e4a94bc0620256fc8a049488ae5206f53a",
-   "s": 8631
+   "h": "29f545f9743aab68387efdb46e3a8170a58f9a21ce16a4509a3c3f35da1e81d1",
+   "s": 8627
   },
   {
    "p": "server/btw.js",
-   "h": "dff1f3614558ef64ed59fd236fd73a8d413e2f4b59e2578cec4a8bca78e3cf45",
-   "s": 3299
+   "h": "83a74ef6546d5f639bfd61783b3aff20e2479ca1b3d850f446eaabec1e2b4dad",
+   "s": 3287
   },
   {
    "p": "server/camera.js",
-   "h": "8944147cc4f2014f304db10d90d752ad3b036c32c6710d21a33f1c91cfa9721d",
-   "s": 11401
+   "h": "d071c164d30fb2d52e30ddf809be3f8237495864b3f0e9ce9a9e5bf2fad9f95c",
+   "s": 11397
   },
   {
    "p": "server/checkpoints.js",
@@ -146,8 +146,8 @@
   },
   {
    "p": "server/cloud.js",
-   "h": "3be9d5d6762ff05709bb73c5d6ab6ee76b314989d74b9f3b48c5958d084545fd",
-   "s": 12488
+   "h": "7a45e244fc2059cd705dd029bcfe4da16d5edb50cc854240b673035f122deee3",
+   "s": 12484
   },
   {
    "p": "server/desktop.js",
@@ -161,13 +161,13 @@
   },
   {
    "p": "server/fixes.js",
-   "h": "9b624531ef331da5fe3ee115c8fd939eb20883bb20c8c7071889e119d3db90d9",
-   "s": 15026
+   "h": "ee3f46224352877100c44f29fa9661b740e5aa0299b97eae56577c4a66842260",
+   "s": 15014
   },
   {
    "p": "server/folderPicker.js",
-   "h": "b4e28ae799a62d5b888bd854289c692dd69bbd32f7ed765a930809aa5dffa2cb",
-   "s": 1953
+   "h": "d4672bfb11068bbf0db47695025a0ba585dbc2e94eff09802f095c126e6c89bc",
+   "s": 1949
   },
   {
    "p": "server/hooks.js",
@@ -176,13 +176,13 @@
   },
   {
    "p": "server/index.js",
-   "h": "dec69f538bfd55fe5b138877faabf9acd308539f4310141360d327c14f0d54a3",
-   "s": 71105
+   "h": "1c426c97020044b41237369ed7c0adc16563b8af45f39cded13f3c73b1b3e451",
+   "s": 71077
   },
   {
    "p": "server/listen.js",
-   "h": "dcfed9bfe43dc4be7059391a7886718dce09f6e6ea19ea440b714d5584a3bbd4",
-   "s": 8250
+   "h": "026890611126233c4bc2adf43030c4572b83163c6153cbaa8ddd9d9a11c715e7",
+   "s": 8246
   },
   {
    "p": "server/live.js",
@@ -211,8 +211,8 @@
   },
   {
    "p": "server/mind/held.js",
-   "h": "dd0c8d497f90d0fa1144486d9a083aaadbe2a4d0cbc216c47c04e9a35edb98ab",
-   "s": 1965
+   "h": "9dd71edf1fedd9d65ab5e425821c62ea3e4325fdd362f7c44d0a2e8f5318da4f",
+   "s": 1961
   },
   {
    "p": "server/mind/journal.js",
@@ -241,8 +241,8 @@
   },
   {
    "p": "server/mind/vault.js",
-   "h": "42fe1c9d2feefb741f6183cef04c396209048655ccf43b727518084ac2a5f9a0",
-   "s": 17385
+   "h": "64fb0558758466288c54aef89b9b097fcc5d031968913bc2af96af30a3732769",
+   "s": 17353
   },
   {
    "p": "server/nodeVersion.js",
@@ -256,8 +256,8 @@
   },
   {
    "p": "server/pcAccess.js",
-   "h": "80c6258a46003131716512fe0662dbdae7b753840c48a4e3c5295605fecf2feb",
-   "s": 5351
+   "h": "c54903ea41b41cb690e378f9770a7a9abe3ad1e10c4933076e12d9510ef91385",
+   "s": 5339
   },
   {
    "p": "server/permissions.js",
@@ -266,8 +266,8 @@
   },
   {
    "p": "server/personality.js",
-   "h": "ac24cf708a00cb114b6628284f09f59385dc782f38b42698bdfaddbae3410608",
-   "s": 6066
+   "h": "c0c9f2dc03d430d18bbb16cd85df8044713910cf8b10b39ff6c87deca13dda45",
+   "s": 6047
   },
   {
    "p": "server/prefs.js",
@@ -276,13 +276,13 @@
   },
   {
    "p": "server/projects.js",
-   "h": "d2cc62b25951d1a7f90a0e2c923c8e022f681208e643f8f6959e00ba4e0cfda0",
-   "s": 6595
+   "h": "4f424a575ecc5769783cdacd0ed3de506215f5b58ac41099eb68a7b3c6aaa4b8",
+   "s": 6591
   },
   {
    "p": "server/prompts.js",
-   "h": "fded58bb395f753815c9facd76ba6ec3b6dae36f4876a627c0d1bcd8472d86cb",
-   "s": 6737
+   "h": "8f6a57a90734c4f63b0da5ad3a405b8410bed3d7c1cb30b8ef3b203fa6c013df",
+   "s": 6733
   },
   {
    "p": "server/providers.js",
@@ -301,8 +301,8 @@
   },
   {
    "p": "server/schedules.js",
-   "h": "b6035925a9cab09413b92549a1b79626860745e2817595751cc71f278d044577",
-   "s": 13236
+   "h": "cf0e67d4894747862e08934161ff0b0e15167b2adb2f1b63a685cff8bd5f1c27",
+   "s": 13232
   },
   {
    "p": "server/searchLog.js",
@@ -311,13 +311,13 @@
   },
   {
    "p": "server/secrets.js",
-   "h": "451cdc731418c1090bdaad106c1356a88f319e2ed1f4e9d2f4ff8e64071a139e",
-   "s": 5548
+   "h": "bafdf100f058a3f0a49872495c8657ca5a074c339b07e8091fb32bc9eef7986f",
+   "s": 5544
   },
   {
    "p": "server/selfUpdate.js",
-   "h": "6347847ab124a32653a23b3247be46814a2a4a4eddd6118e3b0d852d9c8172ae",
-   "s": 4665
+   "h": "68baf5bbb00a3faaf53269195cb2bb190d2e4a1eae14253f2a55f5f22a5b5fd9",
+   "s": 4661
   },
   {
    "p": "server/sessions.js",
@@ -336,8 +336,8 @@
   },
   {
    "p": "server/stats.js",
-   "h": "f69e6f8668cffcdffcda09db65a08df55147bec08bd60cb65c7b00ce2ff08c30",
-   "s": 8911
+   "h": "4f3ac3993b8f39b5eae81002c22ecb74045626c1f445a10df0419b8ff6fec78c",
+   "s": 8907
   },
   {
    "p": "server/stubTemplates.js",
@@ -366,8 +366,8 @@
   },
   {
    "p": "server/tools/admin.js",
-   "h": "cd6aa46213c85d2201b9a94dbd2a895b003c033615121cbed11956da31845585",
-   "s": 6896
+   "h": "ea0fa2edc87dba7e64ae13cd17ef8a21a2006b36ef1a302c1418365cf3d1ec13",
+   "s": 6888
   },
   {
    "p": "server/tools/boards.js",
@@ -376,33 +376,33 @@
   },
   {
    "p": "server/tools/camera.js",
-   "h": "95a2b69ffcfa9db1641bc4518398ea812afe562809c76ef7ed20249ce74508dd",
-   "s": 1380
+   "h": "087576c7f88480974cd7caa4b748e2a3c7c09e659e09ca74b414b11a250a9b64",
+   "s": 1376
   },
   {
    "p": "server/tools/computer.js",
-   "h": "3d8878a27963bee2a1c2497df049717f9f5df9c540bb8613acec1671cc5beca9",
-   "s": 12525
+   "h": "ba69030102b926b4eb69923325cae0a41a44beea2646ec740a145c2a0f87fa6b",
+   "s": 12521
   },
   {
    "p": "server/tools/create.js",
-   "h": "672f86fb94f4e23f64925bd92a6c49e8e43de33af0ca3291057281de6da76cd6",
-   "s": 15502
+   "h": "4322691abef078c203c98b6abb2b52aaaa804ba2bfbd89d662d4518cd0535b0b",
+   "s": 15494
   },
   {
    "p": "server/tools/fixes.js",
-   "h": "2ce51dd69be5d2feaa1276981503f6de9a38461ecd37b48ddf9f78c36f4780b1",
-   "s": 3622
+   "h": "612cb6f78fd6a3cfdcc233c36ae655aa09e16a4c00beff3ded1e5435adaab08d",
+   "s": 3618
   },
   {
    "p": "server/tools/forum.js",
-   "h": "afbf05c3536b7962c129268a5f2bc51e67ecfc610424ff5e9cfc152354a8dcb4",
-   "s": 3507
+   "h": "3c90f28c2822a81b0d3c58cf73e750c598e2094bda6e780575a0ae3812da8cac",
+   "s": 3503
   },
   {
    "p": "server/tools/fs.js",
-   "h": "7ce51576ea87f7d2dd400cd62b19dd005898da97dde04bbfbfd75486c34e22fd",
-   "s": 14872
+   "h": "0cb4f146dd8613eee31e5f2ac6f246c05b151ef2a63a14d0dd9e3f77374d117b",
+   "s": 14868
   },
   {
    "p": "server/tools/media.js",
@@ -421,8 +421,8 @@
   },
   {
    "p": "server/tools/pc.js",
-   "h": "292c1f8f35883ced1e12778f566820f884e10ecec36a53654d10e8df802c86ff",
-   "s": 8601
+   "h": "3ec5c4ff1001ac51e15e6c1e51af3160e31251a950644d7f96be948f5d23ccdd",
+   "s": 8593
   },
   {
    "p": "server/tools/pi.js",
@@ -441,8 +441,8 @@
   },
   {
    "p": "server/tools/schedules.js",
-   "h": "df18c0b0ac1dfc892ee07c51d47ccc725d121e79e7902475d224140f3203457d",
-   "s": 3246
+   "h": "3b471ed3c80cd2011ff8b9be3da601712b9fc5c04002c0ff3726928e7e259f3a",
+   "s": 3242
   },
   {
    "p": "server/tools/shell.js",
@@ -466,8 +466,8 @@
   },
   {
    "p": "server/tools/vercel.js",
-   "h": "d05e81578ee78e521bd8da65db4628b5f1b4153eb858c92f835e0a7c212a8cad",
-   "s": 5765
+   "h": "471bcddd538f087af2178c16e3c693bce62b188c25b39cf92633bb66ac01c290",
+   "s": 5761
   },
   {
    "p": "server/tools/vision.js",
@@ -486,8 +486,8 @@
   },
   {
    "p": "server/webchat.js",
-   "h": "7fa1105b713657c78b2895affd8511a575fcad51f1fb62c330eaf8bedce3c6ce",
-   "s": 12758
+   "h": "afc5b75008a822263b939c0b3e45bd82e02abf2f109b9b5918d9df3007b96461",
+   "s": 12750
   },
   {
    "p": "server/workspace.js",
@@ -1001,13 +1001,13 @@
   },
   {
    "p": "src/components/AiPanel.css",
-   "h": "4d436a994a5dadf72a69f715be193a3f9cd5d16e00091078e01a9405a6b2c24b",
-   "s": 13812
+   "h": "d09a78a9668376e569fa69b1dc3b1f5d0d050e72443bc770c7640b0ee7da2e45",
+   "s": 13804
   },
   {
    "p": "src/components/AiPanel.jsx",
-   "h": "26f5d298b3400e6a1536707113b3b1a8bc793a661033a90b5dc3d626984f7b0d",
-   "s": 47691
+   "h": "63a3f1c3836a6d24103b2d48a5a8faa13fcc3e4f7c6d1c1e8aacc800eb5a5dbd",
+   "s": 47655
   },
   {
    "p": "src/components/AppShell.css",
@@ -1016,8 +1016,8 @@
   },
   {
    "p": "src/components/AppShell.jsx",
-   "h": "ebdd12e73a9e5362136dafda463b2e05b3bd7eed492c27b841fcc15a74c08aee",
-   "s": 24830
+   "h": "b1570de5360060bee186820b7de461d80a66c3f8a36ee22d0ae8a127033fcd1a",
+   "s": 24806
   },
   {
    "p": "src/components/ApprovalModal.css",
@@ -1026,8 +1026,8 @@
   },
   {
    "p": "src/components/ApprovalModal.jsx",
-   "h": "77245a070df8a3506fe0b33963147ca2a4eca5a16a8494e48c117d3421886ec7",
-   "s": 7400
+   "h": "d41d94ce3971d3cf5b19af07cfb0609abbde158e9656a256fec2eee862557120",
+   "s": 7392
   },
   {
    "p": "src/components/CodeEditor.css",
@@ -1036,8 +1036,8 @@
   },
   {
    "p": "src/components/CodeEditor.jsx",
-   "h": "ef5d3f33f298368baf3e937d20cf328eefabb78ed4922bfc50263a25179745b9",
-   "s": 18220
+   "h": "e9b0ba819ec5361ad390700bff715da8e9914a34dc6dae245261be1c76e8391e",
+   "s": 18216
   },
   {
    "p": "src/components/CommandPalette.css",
@@ -1046,8 +1046,8 @@
   },
   {
    "p": "src/components/CommandPalette.jsx",
-   "h": "9208dc64caee1e146c63e43dfe9b2fb6f101077a7b62699403e9cb079aea3d6e",
-   "s": 8039
+   "h": "759972c671f32ada72fb4cbabdc78bf700111023881a59178cef8f1de344888f",
+   "s": 8031
   },
   {
    "p": "src/components/ContextMenu.css",
@@ -1086,8 +1086,8 @@
   },
   {
    "p": "src/components/FileExplorer.jsx",
-   "h": "f6f6fb996d61428edaf078b1e4422e9019b87ce104e9f1f7872587f7dea2bae1",
-   "s": 5103
+   "h": "676ff93a2efe4b043f0cc41f1c76a3553a76c0b36eecde3fb7ff1869cce05c4e",
+   "s": 5099
   },
   {
    "p": "src/components/HelpModal.css",
@@ -1096,8 +1096,8 @@
   },
   {
    "p": "src/components/PresenceChat.jsx",
-   "h": "ba3c0115cf17a7c863b4fdff796b07e37922d672028d8a7e0d16f8cb9e01e5e1",
-   "s": 12934
+   "h": "3d06ebecff4fe5a41d28cb4015a14d0574be03ff77c354be2d7470681f4f37b6",
+   "s": 12922
   },
   {
    "p": "src/components/PresenceView.css",
@@ -1106,8 +1106,8 @@
   },
   {
    "p": "src/components/PresenceView.jsx",
-   "h": "015afa123b5c1a7c4d8e812be46a370b066385e1342269c020c44fc08c368368",
-   "s": 27572
+   "h": "ac1a7955bbd841f813a4be561101d472a7342f281a8178ed71be6661122ba81b",
+   "s": 27610
   },
   {
    "p": "src/components/PreviewPanel.css",
@@ -1126,18 +1126,18 @@
   },
   {
    "p": "src/components/ProjectBar.jsx",
-   "h": "51ddc844de3c70b2ef346c33a72b427595a47e7a71f78f4455b9c4724cccd838",
-   "s": 8365
+   "h": "836452d299a70787c0eb03527f46566f70c82752b12358d513a70f0169fdf9ce",
+   "s": 8357
   },
   {
    "p": "src/components/SettingsModal.css",
-   "h": "c52b09a119b851df6f33e1a06c20240953d7acb0a869f053dcef39d5fec7123f",
-   "s": 16400
+   "h": "41754046eff33db572790a2d154093efe07d90840ea8773487b791f6fedb13b0",
+   "s": 16392
   },
   {
    "p": "src/components/SettingsModal.jsx",
-   "h": "e3ff78a28a034c0929b26c34d1edc083135c58eefcc2caf688d53f4445f65e5e",
-   "s": 21291
+   "h": "a2fd326d52527d4c4d53856b02250620ac2d14ab45e10033b063a80446399837",
+   "s": 21247
   },
   {
    "p": "src/components/SkillsModal.css",
@@ -1156,8 +1156,8 @@
   },
   {
    "p": "src/components/Splash.jsx",
-   "h": "f2a75dca1ed811bd287ce02e3da38ec76b918d9702be3d9646cc94b2c04ad3c8",
-   "s": 3480
+   "h": "afe0d68a3737f863a33766f29e9cf9a4b8ae9062c0ebd8398b5d44746744fd36",
+   "s": 3476
   },
   {
    "p": "src/components/account/AccountBar.css",
@@ -1166,8 +1166,8 @@
   },
   {
    "p": "src/components/account/AccountBar.jsx",
-   "h": "10454f9f1e00546a336aab831a93b99489382c6bbbd8fe59f8c5e18fd34480f1",
-   "s": 11970
+   "h": "038e3ee049012638adb86e728b6a96ec3a0ce9af9fc4024f1d2dba3d0a1cba1b",
+   "s": 11966
   },
   {
    "p": "src/components/doctor/DoctorView.css",
@@ -1176,48 +1176,48 @@
   },
   {
    "p": "src/components/doctor/DoctorView.jsx",
-   "h": "1ddfddefcee6504cf9a443cb17db21eaaf90cdad1e0a15fdc1d352bc96716cfc",
-   "s": 8415
+   "h": "cdcca946dd11c211d69e06f356461b02a42d1db57d682efe75cc270c39629a9a",
+   "s": 8399
   },
   {
    "p": "src/components/settings/AgentTab.jsx",
-   "h": "9a7097bf3b0dc0df72e2c0b460dcaed588fd13d67bbbd4f449f7a2dc6c442865",
-   "s": 15005
+   "h": "cba4152e703de5bea75b9b1a2392472668336dd950c5d346b9e75374bd7938cf",
+   "s": 14965
   },
   {
    "p": "src/components/settings/CameraTab.jsx",
-   "h": "181d234ac903358fc88a470658285ff17bb031693d0b6286d04d646d37e5290f",
-   "s": 7141
+   "h": "a6e9bca6885252de33b8da30fac0058b1b4390491a55af7529d1b480b16ba852",
+   "s": 7129
   },
   {
    "p": "src/components/settings/ConnectionsTab.jsx",
-   "h": "329159975ccaee21c15cfa772924b536ca275212be30f0144693e8b51a54754d",
-   "s": 16194
+   "h": "c550a5464ed6ec0ae76a71254f2bce2cb19aac5be7d0f49b2088ad7231efe2ca",
+   "s": 16146
   },
   {
    "p": "src/components/settings/MediaTab.jsx",
-   "h": "20ad66b124105229fc64a06e2f20dfe203143fc31517ec2ff1dbdbdfd6aa6366",
-   "s": 2677
+   "h": "ed5c8bdfd81a9c00d90ca44b3cb30ba3bc9cec653645062db7abddc22a3ce162",
+   "s": 2665
   },
   {
    "p": "src/components/settings/MemoryTab.jsx",
-   "h": "8ef9b557062e341c7811284914dfe5396e14556b6bc9d87a8609965130180371",
-   "s": 8766
+   "h": "4ccb4fea98207570daf8901bc3d2fa70f542f260d7c74b34080c768a66497872",
+   "s": 8726
   },
   {
    "p": "src/components/settings/PersonalityTab.jsx",
-   "h": "1e571500e5e3a39f6f47b2fab40ea7a918c861d68a547d6ff3e3fc55e40d2e4f",
-   "s": 6558
+   "h": "c570461f39bb42bf202530c32aa68c765a28c9b3626424e06473dc797af2d78c",
+   "s": 6550
   },
   {
    "p": "src/components/settings/SchedulesTab.jsx",
-   "h": "43a3cd1b94ed32aee72e1cfd435e17460057e9a5198ca49af0be98f6eed68d56",
-   "s": 8338
+   "h": "971e9de32a3e79e32a0c4f2b5e17fa85dead4dc44beb660094d7c0724bc3db00",
+   "s": 8322
   },
   {
    "p": "src/components/settings/VoiceTab.jsx",
-   "h": "8611d04f7a1596847bad642e581287fd39e4c72784d56e8f03aa88ad9c136716",
-   "s": 10805
+   "h": "d145b8794c86b30cd3024962c6117fee550c128569208bf781d2281aed5a68c1",
+   "s": 10765
   },
   {
    "p": "src/components/settings/shared.jsx",
@@ -1236,8 +1236,8 @@
   },
   {
    "p": "src/components/stats/StatsView.jsx",
-   "h": "76497f7a04e3e371b5f46d666493f2b3feed39ebe3cca7f94ed7c1fa0ee5ddd6",
-   "s": 10102
+   "h": "b7e3cceeed03db90b6882c79055c35855ea34dcb89fe2b487407a66e575fa8cd",
+   "s": 10086
   },
   {
    "p": "src/hooks/useProviderTokenBudget.js",
@@ -1246,8 +1246,8 @@
   },
   {
    "p": "src/hooks/useWorkspace.js",
-   "h": "7dd2af22dec78fea0b3b8de6694390bf2210f0e59d51b98eaf441088e9bfb998",
-   "s": 11347
+   "h": "75475eecc06ab7b8bc67dfcab07915be4dafcd88cc9e8dba76c87d564c85ef97",
+   "s": 11335
   },
   {
    "p": "src/main.jsx",
@@ -1256,13 +1256,13 @@
   },
   {
    "p": "src/presence/BrainNetwork.js",
-   "h": "ff6234791b4ba29f3dcb4725ced33569f6b514408008b776fbc480b0a26369f1",
-   "s": 26714
+   "h": "735db85163eab220e3d5f61e71abbfb7c2aa703f8f141a0c46faea5c58b8d82f",
+   "s": 26710
   },
   {
    "p": "src/presence/FaceScene.js",
-   "h": "9090a72310af2f0bcf0681bdd929b69a19c1128899737f59931041c9962f54d6",
-   "s": 26622
+   "h": "0f074f011e8a8b4a30dbb64a813fa31b586c0f7ed1fdd7ad168b9a1891190866",
+   "s": 18270
   },
   {
    "p": "src/presence/NeuralCore.js",
@@ -1298,6 +1298,21 @@
    "p": "src/presence/emotionEngine.js",
    "h": "2dbac4a1d92d299fa1639f6ccb068d616b19b703585b48f47b119c6ba34d23a6",
    "s": 14140
+  },
+  {
+   "p": "src/presence/omi/faceGL.js",
+   "h": "5bdce2830d3f16b8acc4020841ab5bdc34db5b397b50842a19e446183ce522e6",
+   "s": 19965
+  },
+  {
+   "p": "src/presence/omi/faceModel.js",
+   "h": "8e7c663ca51468ea4126d61f921f913fe2fbaaac148958f3c71f10a5537fc43d",
+   "s": 19195
+  },
+  {
+   "p": "src/presence/omi/mouthSync.js",
+   "h": "62c017f985b18448512da870152fc763f5f55944a297a83c054dd069591ddb09",
+   "s": 4064
   },
   {
    "p": "src/presence/voice.js",
@@ -1351,8 +1366,8 @@
   },
   {
    "p": "src/utils/updateOmnione.js",
-   "h": "4da68c4124705005f6435c03275e40acfc4cf277b9cfdb3a3d7c280f6d9c6f0b",
-   "s": 1935
+   "h": "a99ccb4ccf1207c59b6d438d28ec88edfbe3c91f6abc68e67820acb75e1eb6d2",
+   "s": 1931
   },
   {
    "p": "src/utils/workspaceApi.js",
@@ -1361,8 +1376,8 @@
   },
   {
    "p": "src/widgets/EmotionWidget.jsx",
-   "h": "0cb29272482a7adf95ae00e3cc834190a70ba504418cc48b6512f4ee381c40b8",
-   "s": 4248
+   "h": "4f76b8c67fb3d26c7bd58a5b5836bc838ab870f0fb6656ec79b64462d07f21d2",
+   "s": 4244
   },
   {
    "p": "src/widgets/NeuralWidget.jsx",
@@ -1371,8 +1386,8 @@
   },
   {
    "p": "src/widgets/PresenceWidget.jsx",
-   "h": "d94ecf79bd70aefbfc3c513d0ba714021bb9b381199303c714f2b43e7180adb3",
-   "s": 15533
+   "h": "f182a306d77f62798e94890015407c06aa7b912562da9eb2d5608ee89fcbd92f",
+   "s": 15514
   },
   {
    "p": "src/widgets/Widget.css",
@@ -1381,18 +1396,18 @@
   },
   {
    "p": "src/widgets/WidgetPage.jsx",
-   "h": "63c8fb9d9ea3cb0d764764db965826c3bebc992bc591fdb87802ee104a5d02bd",
-   "s": 3128
+   "h": "d9b7123b00ce548b22ad2154d9c1f79c40a1f59565363287f55863e4d1bc6acb",
+   "s": 3120
   },
   {
    "p": "src/widgets/liveFeed.js",
-   "h": "98383fd1c2643302d94a20ed3217b01605caab281d691bda15d010ce2b410376",
-   "s": 1646
+   "h": "036934e3489d214e9a3678b3be8bc641d0f1f94e395fd115380f089d519f927b",
+   "s": 1642
   },
   {
    "p": "src/widgets/native.js",
-   "h": "20e43371246e3c56f5290bab435871e40425d878e61fb2ec98f5437ba9dc6aa2",
-   "s": 1823
+   "h": "08e71912213638d3ba718fe8ccdc9456ce2c68896b861aa385c59a6ea364ccae",
+   "s": 1819
   },
   {
    "p": "src/widgets/runPrompt.js",

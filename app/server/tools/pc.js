@@ -1,9 +1,9 @@
 // Whole-PC reading tools: look anywhere, change nothing.
 //
-// These take full paths (C:\…) and can reach every drive, so Omi-One can
+// These take full paths (C:\…) and can reach every drive, so Omi can
 // follow a problem wherever it is: a broken PATH entry, a tool installed
 // twice, a project's lockfile. Secrets are refused (see pcAccess.js), and
-// none of these change anything: changes outside Omi-One's folder are fixes
+// none of these change anything: changes outside Omi's folder are fixes
 // it prepares with propose_fix, which you accept or reject.
 
 import fs from 'node:fs';

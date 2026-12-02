@@ -2,7 +2,7 @@
 // laid out the way Obsidian expects, so it can be opened there as a vault.
 //
 //   vault/
-//     Omi-One.md            home: topics, latest reflections, counts
+//     Omi.md            home: topics, latest reflections, counts
 //     Memories/<title>.md   one note per memory, its links as [[wiki-links]]
 //     Topics/<topic>.md     one note per tag, linking every memory about it
 //
@@ -124,7 +124,7 @@ export function renderNote(m, nameOf, titleById = () => '') {
     `created: ${new Date(m.createdAt).toISOString()}`,
     `source: ${m.source || 'agent'}`,
     // How often it was actually used: found by a search, or built on by a
-    // new memory or a link. Kept by Omi-One; an edit here is ignored.
+    // new memory or a link. Kept by Omi; an edit here is ignored.
     `used: ${m.uses || 0}`,
     ...(m.lastUsed ? [`last_used: ${new Date(m.lastUsed).toISOString()}`] : []),
     '---',
@@ -180,7 +180,7 @@ function writeHubs(ix, rows) {
       .sort((a, b) => b.importance - a.importance || b.createdAt - a.createdAt)
       .map((m) => `- ${noteLink(ix.notes[m.id].file, titleOf(m))} (${m.kind}, importance ${m.importance}${m.uses ? `, used ${m.uses}×` : ''})`)
       .join('\n');
-    writeFile(path.join(topicDir(), file), `---\ntype: topic\n---\n<!-- Written by Omi-One from the memories tagged "${t}". Edits here are overwritten. -->\n\n${list}\n`);
+    writeFile(path.join(topicDir(), file), `---\ntype: topic\n---\n<!-- Written by Omi from the memories tagged "${t}". Edits here are overwritten. -->\n\n${list}\n`);
   }
   for (const f of fs.readdirSync(topicDir())) {
     if (f.endsWith('.md') && !want.has(f.toLowerCase())) fs.rmSync(path.join(topicDir(), f), { force: true });
@@ -190,15 +190,15 @@ function writeHubs(ix, rows) {
   const links = rows.reduce((n, r) => n + (r.links || []).length, 0) / 2;
   const topics = [...byTopic.entries()].sort((a, b) => b[1].length - a[1].length);
   const home = [
-    '<!-- Written by Omi-One. Edits here are overwritten; edit the notes in Memories/ instead. -->',
-    '# Omi-One\'s memory',
+    '<!-- Written by Omi. Edits here are overwritten; edit the notes in Memories/ instead. -->',
+    '# Omi\'s memory',
     '',
     `${rows.length} memories, ${Math.round(links)} links between them, ${byTopic.size} topics.`,
     '',
     '## How this vault works',
     '',
     '- The memory itself is `.gwn-mind/stream.jsonl`; these notes are written from it, and **regenerated** from it, never merged into. Every note is rewritten whenever its memory changes.',
-    '- Edits flow back. Change a note\'s text, its `importance` / `kind` / `tags`, or the links under "Linked memories", and Omi-One takes the change in within a minute. A new note written in Memories/ becomes a new memory. `used`, `title` and `aliases` are Omi-One\'s and are not read back.',
+    '- Edits flow back. Change a note\'s text, its `importance` / `kind` / `tags`, or the links under "Linked memories", and Omi takes the change in within a minute. A new note written in Memories/ becomes a new memory. `used`, `title` and `aliases` are Omi\'s and are not read back.',
     '- Filenames are short slugs, assigned once and never changed, so links never break. The full title is in each note\'s `title` (and `aliases`, so Obsidian finds it by its title).',
     '- Renaming a note is safe (it is followed by its `id`). Deleting a note does not forget the memory; the note is written back.',
     '',
@@ -215,7 +215,7 @@ function writeHubs(ix, rows) {
     })(),
     '',
   ].join('\n');
-  writeFile(path.join(vaultDir(), 'Omi-One.md'), home);
+  writeFile(path.join(vaultDir(), 'Omi.md'), home);
 }
 
 // --- reading edits back ----------------------------------------------------------

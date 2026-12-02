@@ -241,7 +241,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
                   step: { id: `tool-${ev.id}`, label: `${ev.name}(${summarizeArgs(ev.input)})`, status: 'run' },
                 });
               } else if (ev.type === 'tool_result' && ev.ok && mediaFrom(ev.result).length) {
-                // Pictures, songs and videos Omi-One made show up in the chat.
+                // Pictures, songs and videos Omi made show up in the chat.
                 const items = mediaFrom(ev.result);
                 setHistory((h) => [...h, { role: 'media', id: `m-${ev.id}`, items }]);
                 setShowHistory(true);
@@ -285,7 +285,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
                 setHistory((h) => [
                   ...h,
                   { role: 'assistant', text: (ev.text ?? acc).slice(0, 4000) },
-                  // Out of steps: Omi-One summed up; offer to carry on.
+                  // Out of steps: Omi summed up; offer to carry on.
                   ...(ev.limitReached ? [{ role: 'limit', id: `limit-${Date.now()}`, steps: ev.maxIterations }] : []),
                 ]);
                 if (ev.limitReached) setShowHistory(true);
@@ -364,7 +364,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
   /* Cancel the run in flight. Aborting the fetch closes the response, the
    * server sees res 'close', and that becomes the run's AbortSignal — which
    * kills an in-flight command and releases the session's run lock. */
-  // A message sent while Omi-One was working: it goes out as soon as the
+  // A message sent while Omi was working: it goes out as soon as the
   // interrupted task has stopped.
   const interruptRef = useRef(null);
   useEffect(() => {
@@ -410,7 +410,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
     clearPrompt: () => { setPaletteOpen(false); setPrompt(''); setActiveSkill(null); setTimeout(() => taRef.current?.focus(), 30); },
     newSession: ({ quiet = false, keepView = false } = {}) => {
       if (keepView) {
-        // Omi-One switched project: the answer stays on screen, the next
+        // Omi switched project: the answer stays on screen, the next
         // message starts a chat in the new project.
         sessionIdRef.current = null;
         setSessionId(null);
@@ -467,7 +467,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
   };
 
   /* /update-omnione: says what's out, and updates only after a click, since
-   * the restart stops whatever Omi-One is doing. */
+   * the restart stops whatever Omi is doing. */
   const updateOmnione = async () => {
     try {
       const c = await checkUpdate();
@@ -513,7 +513,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
     }
   };
 
-  // /btw <question>: a quick side question. Works while Omi-One is busy;
+  // /btw <question>: a quick side question. Works while Omi is busy;
   // the answer shows here but isn't added to the conversation (see server/btw.js).
   const askBtw = async (question) => {
     const id = `btw-${Date.now()}`;
@@ -743,7 +743,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
           <div className="ai-panel__history">
             {history.map((m, i) => (m.role === 'limit' ? (
               <div key={m.id} className="ai-panel__limit" role="note">
-                <span>Omi-One used all {m.steps} steps allowed for one task.</span>
+                <span>Omi used all {m.steps} steps allowed for one task.</span>
                 <button
                   type="button"
                   className="ai-panel__limit-go"
@@ -764,7 +764,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
                   <button type="button" className="ai-panel__btw-x" onClick={() => dismissBtw(m.id)} aria-label="Dismiss" title="Dismiss">×</button>
                 </div>
                 <div className={`ai-panel__btw-a${m.failed ? ' is-failed' : ''}`}>
-                  {m.answer === null ? <span className="ai-panel__btw-wait">Omi-One is answering…</span> : m.answer}
+                  {m.answer === null ? <span className="ai-panel__btw-wait">Omi is answering…</span> : m.answer}
                 </div>
               </div>
             ) : m.role === 'cmd' ? (
@@ -907,7 +907,7 @@ export default function AiPanel({ onGenerate, generating, trace, files, api }) {
               onPaste={onPaste}
               placeholder={
                 generating
-                  ? 'Omi-One is working… send a message to interrupt, or /btw to ask on the side'
+                  ? 'Omi is working… send a message to interrupt, or /btw to ask on the side'
                   : settings.hasOwnKey
                   ? 'Describe a project, type "/" for commands, or pick a skill…'
                   : settings.provider === 'gwn-local'

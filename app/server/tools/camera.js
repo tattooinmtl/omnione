@@ -1,4 +1,4 @@
-// camera_look: Omi-One takes a picture with the live camera, mid-task ("hold
+// camera_look: Omi takes a picture with the live camera, mid-task ("hold
 // it closer… now let me look again"). Only while the user has the camera on,
 // and never in a run nobody is watching (heartbeat, scheduled tasks).
 

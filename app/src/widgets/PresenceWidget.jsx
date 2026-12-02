@@ -11,10 +11,10 @@ import { useCamera } from '../utils/camera.js';
 import { subscribeStream } from '../utils/stream.js';
 import { checkUpdate, startUpdate, spokenAnswer, isUpdateRequest } from '../utils/updateOmnione.js';
 
-/* The Presence widget: Omi-One's face in a small floating window, always
+/* The Presence widget: Omi's face in a small floating window, always
  * listening.
  *
- * Say "Omi-One …" (or "Hey Omi …"): Windows' offline recognizer, run by the
+ * Say "Omi …" (or "Hey Omi …"): Windows' offline recognizer, run by the
  * server only while this window listens, hears it; what follows the wake
  * word becomes a prompt in the current conversation, run from here, and the
  * answer is spoken through the face. Everything else said nearby is ignored
@@ -23,9 +23,9 @@ import { checkUpdate, startUpdate, spokenAnswer, isUpdateRequest } from '../util
  * Tool approvals show right here, the administrator one in red; Windows
  * still asks (UAC) after an administrator yes.
  *
- * "Omi-One, update yourself" (or /update-omnione typed here) is not a
+ * "Omi, update yourself" (or /update-omnione typed here) is not a
  * question: it checks for a newer OmniOne and, if there is one, asks before
- * restarting (a click, or "Omi-One, yes"). */
+ * restarting (a click, or "Omi, yes"). */
 
 const LS_MUTE = 'gwn.widget.muted';
 const LS_VOICE = 'gwn.presence.voice';
@@ -86,7 +86,7 @@ export default function PresenceWidget({ origin }) {
       engine.current.setSpeaking(speaking ? Math.min(1, audio.level * 1.4) : 0);
       const f = engine.current.update(dt);
       face?.setParams(f);
-      face?.setVoice(speaking ? Math.min(1, audio.level * 1.6) : 0);
+      face?.setVoice(speaking ? Math.min(1, audio.level * 1.6) : 0, speaking ? audio.samples : null);
       face?.render(dt);
       raf = requestAnimationFrame(loop);
     };
@@ -187,7 +187,7 @@ export default function PresenceWidget({ origin }) {
     r.done.finally(() => { if (run.current === r) run.current = null; });
   }, [origin, checkForUpdate]);
 
-  // Always listening (unless muted): Windows' recognizer, wake word "Omi-One",
+  // Always listening (unless muted): Windows' recognizer, wake word "Omi",
   // through this window's shared stream (utils/stream.js). The server re-opens
   // the stream when the wake word is switched on or off in Settings → Voice.
   useEffect(() => {
@@ -201,8 +201,8 @@ export default function PresenceWidget({ origin }) {
       else if (ev.type === 'heard') {
         // Its own voice coming back through the speakers is not a question.
         if (voice.current?.mode === 'speaking' || Date.now() - lastSpoke.current < 1200) return;
-        if (!ev.text) { setCaption('Yes? Say "Omi-One" and then your question.'); return; }
-        // Waiting for a yes to the update: "Omi-One, yes" / "Omi-One, not now".
+        if (!ev.text) { setCaption('Yes? Say "Omi" and then your question.'); return; }
+        // Waiting for a yes to the update: "Omi, yes" / "Omi, not now".
         const answer = updateRef.current?.state === 'asking' ? spokenAnswer(ev.text) : null;
         if (answer) { answerUpdate(answer === 'yes'); return; }
         if (isUpdateRequest(ev.text)) { checkForUpdate(); return; }
@@ -250,7 +250,7 @@ export default function PresenceWidget({ origin }) {
       : listen.state === 'error' || listen.state === 'unsupported' ? 'error' : 'starting';
   const micText = {
     muted: 'Muted — the microphone is off',
-    listening: 'Listening — say “Omi-One…”',
+    listening: 'Listening — say “Omi…”',
     starting: 'Starting the microphone…',
     error: listen.state === 'unsupported' ? 'Voice input needs Windows' : (listen.error?.message || 'Voice input stopped'),
   }[mic];
@@ -286,7 +286,7 @@ export default function PresenceWidget({ origin }) {
       {update && (
         <div className="wpres__approval" role="alertdialog" aria-label="Update OmniOne">
           <div className="wpres__approval-head">UPDATE TO v{update.version}?</div>
-          <p className="wpres__approval-warn">OmniOne restarts, and stops anything Omi-One is doing. Say “Omi-One, yes” or click.</p>
+          <p className="wpres__approval-warn">OmniOne restarts, and stops anything Omi is doing. Say “Omi, yes” or click.</p>
           <div className="wpres__approval-actions">
             <button type="button" className="is-deny" onClick={() => answerUpdate(false)} disabled={update.state !== 'asking'}>Not now</button>
             <button type="button" className="is-allow" onClick={() => answerUpdate(true)} disabled={update.state !== 'asking'}>
@@ -305,7 +305,7 @@ export default function PresenceWidget({ origin }) {
           <div className="wpres__level"><i style={{ width: `${Math.round((mic === 'listening' ? level : 0) * 100)}%` }} /></div>
         </div>
         <form className="wpres__type" onSubmit={submitTyped}>
-          <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="…or type to Omi-One" aria-label="Type to Omi-One" />
+          <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="…or type to Omi" aria-label="Type to Omi" />
           <button type="button" className={`wpres__small ${voiceOn ? 'is-on' : ''}`} onClick={toggleVoice} title={voiceOn ? 'Voice on' : 'Voice off'}>{voiceOn ? '🔊' : '🔇'}</button>
           <button
             type="button"

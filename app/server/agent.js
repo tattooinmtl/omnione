@@ -343,7 +343,7 @@ export async function* runAgent({
     yield { type: 'turn_end', iteration, stopReason: 'tool_use' };
   }
 
-  // Ran out of steps. Rather than stopping in silence, Omi-One sums up in
+  // Ran out of steps. Rather than stopping in silence, Omi sums up in
   // one last reply (no tools): what's done, what's left. The user can press
   // Continue to give it another round of steps.
   appendEvent(sessionId, { type: 'max_iterations', maxIterations });
@@ -358,7 +358,7 @@ export async function* runAgent({
     } catch { /* the plain message below still explains */ }
   }
   summary = summary.trim() || `I've used all ${maxIterations} steps allowed for one task and stopped before finishing. Press Continue and I'll carry on from here.`;
-  // Saved as Omi-One's reply (right after the last tool results, so the
+  // Saved as Omi's reply (right after the last tool results, so the
   // conversation stays valid): "Continue" then picks up from it.
   appendMessage(sessionId, { role: 'assistant', content: [{ type: 'text', text: summary }] });
   if (withMind) {

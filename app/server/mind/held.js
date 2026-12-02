@@ -1,6 +1,6 @@
 // Memory writes held for the user's review.
 //
-// Omi-One remembers on its own: asking first would mean it remembers
+// Omi remembers on its own: asking first would mean it remembers
 // nothing. But a run that has read outside content (a web page, search
 // results, a forum post, MCP output; see taint.js) may have been told what
 // to "remember" by whoever wrote it, and memories load into every later

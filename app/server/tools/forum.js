@@ -1,4 +1,4 @@
-// The forum on omnione.globalwarningnetworks.com, for Omi-One.
+// The forum on omnione.globalwarningnetworks.com, for Omi.
 //
 // Reading is free. Posting and commenting publish under the user's name, so
 // they are classed 'execute': they always stop for the user's approval (the

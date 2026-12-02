@@ -203,7 +203,7 @@ export async function cloneVoice({ sample, name, previewText }, ctx = {}) {
       }
     } catch { /* the clone worked; the preview is a nicety */ }
   }
-  return { ok: true, result: { voiceId, name: entry.name, preview, note: 'MiniMax deletes a cloned voice that is not used within 7 days. Use it with text_to_speech (voice_id), or pick it for Omi-One in Settings → Voice.' } };
+  return { ok: true, result: { voiceId, name: entry.name, preview, note: 'MiniMax deletes a cloned voice that is not used within 7 days. Use it with text_to_speech (voice_id), or pick it for Omi in Settings → Voice.' } };
 }
 
 registerTool({
@@ -224,7 +224,7 @@ registerTool({
 
 registerTool({
   name: 'voice_list',
-  description: "List the voices cloned for this user (voice_id and name) and the voice Omi-One speaks with now.",
+  description: "List the voices cloned for this user (voice_id and name) and the voice Omi speaks with now.",
   permission: 'read',
   schema: { type: 'object', properties: {} },
   handler: () => {

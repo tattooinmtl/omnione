@@ -22,7 +22,7 @@ export default function PersonalityTab() {
       await api('/api/personalities/active', { method: 'POST', body: { id } });
       setData((d) => ({ ...d, active: id }));
       const p = data.list.find((x) => x.id === id);
-      setMsg({ text: `Omi-One is now ${p?.name || id}. It applies from the next message.`, error: false });
+      setMsg({ text: `Omi is now ${p?.name || id}. It applies from the next message.`, error: false });
     } catch (e) { setMsg({ text: e.message, error: true }); }
   };
 
@@ -51,7 +51,7 @@ export default function PersonalityTab() {
     <>
       <Section
         title="Personality"
-        lead="A role Omi-One plays when it talks to you, with its own tone and voice. It sits on top of SOUL.md, which stays yours. Code, commands and facts never change with the role."
+        lead="A role Omi plays when it talks to you, with its own tone and voice. It sits on top of SOUL.md, which stays yours. Code, commands and facts never change with the role."
       >
         <div className="settings-persona__grid" role="radiogroup" aria-label="Personality">
           {data.list.map((p) => (

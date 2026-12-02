@@ -3,9 +3,9 @@ import './DoctorView.css';
 
 /* Doctor & fixes.
  *
- * Omi-One scans the PC (pc_diag) and prepares fixes (propose_fix). A fix is
+ * Omi scans the PC (pc_diag) and prepares fixes (propose_fix). A fix is
  * only a plan until you press Apply here: this is the one place where
- * anything outside Omi-One's folder gets changed. Applied fixes can be
+ * anything outside Omi's folder gets changed. Applied fixes can be
  * undone (files and settings are backed up).
  */
 
@@ -169,7 +169,7 @@ export default function DoctorView({ onClose }) {
       <div className="doc__bar">
         <span className="doc__title">DOCTOR &amp; FIXES</span>
         <button type="button" className="doc-btn doc-btn--go" onClick={scan}>Run a doctor scan</button>
-        <span className="doc__hint">Omi-One scans and prepares fixes. Nothing changes until you press Apply.</span>
+        <span className="doc__hint">Omi scans and prepares fixes. Nothing changes until you press Apply.</span>
         <button type="button" className="doc__close" onClick={onClose} aria-label="Close">×</button>
       </div>
       <div className="doc__body">
@@ -179,7 +179,7 @@ export default function DoctorView({ onClose }) {
             <section>
               <h2 className="doc__h">Waiting for you {pending.length > 0 && <span className="doc-count">{pending.length}</span>}</h2>
               {pending.length === 0
-                ? <p className="doc__empty">No fixes waiting. Run a doctor scan, or ask Omi-One to look into a problem; the fixes it prepares appear here.</p>
+                ? <p className="doc__empty">No fixes waiting. Run a doctor scan, or ask Omi to look into a problem; the fixes it prepares appear here.</p>
                 : pending.map((f) => <FixCard key={f.id} fix={f} onAct={act} busy={busyId === f.id} />)}
             </section>
             {history.length > 0 && (

@@ -1,7 +1,7 @@
 // Projects: separate threads of work, each with its own notes, goals and
 // chats, so one project's details don't follow you into every conversation.
 //
-// Omi-One's core memory used to have a single "project" block, always in the
+// Omi's core memory used to have a single "project" block, always in the
 // prompt: whatever the last big job was (an ESP32 board, say) came up in every
 // chat. Now that block belongs to the open project. With no project open the
 // chat is general, and no project notes are loaded at all.

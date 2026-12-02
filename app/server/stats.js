@@ -2,7 +2,7 @@
 //
 // Everything the Stats page shows: tokens in and out per model, what the
 // heartbeat spent on its own time, tool calls and failures, requests,
-// sessions, approvals, errors, and how Omi-One's mood moved. Numbers only —
+// sessions, approvals, errors, and how Omi's mood moved. Numbers only —
 // never message content.
 //
 // One small JSON file of daily buckets (.gwn-stats.json), 120 days deep.

@@ -91,7 +91,7 @@ export default function AppShell() {
     return () => window.removeEventListener('hashchange', route);
   }, [openSettings]);
 
-  // Fixes Omi-One prepared and nobody has looked at: a badge in the account menu.
+  // Fixes Omi prepared and nobody has looked at: a badge in the account menu.
   useEffect(() => {
     let alive = true;
     const check = () => fetch('/api/fixes').then((r) => r.json())
@@ -298,10 +298,10 @@ export default function AppShell() {
       }
     };
     window.addEventListener('gwn:generation-result', handler);
-    // Files Omi-One writes during this run open as tabs.
+    // Files Omi writes during this run open as tabs.
     wsp.setAutoOpen(true);
 
-    // Omi-One reads the project's files itself with its tools; the editor
+    // Omi reads the project's files itself with its tools; the editor
     // no longer pastes them into every prompt.
     window.dispatchEvent(new CustomEvent('gwn:request-generation', {
       detail: { prompt: promptText },
@@ -468,7 +468,7 @@ function HelpModal({ onClose }) {
         </header>
         <div className="help-modal__body">
           <h4>Slash commands</h4>
-          <p>Type <code>/</code> in the prompt to open the command palette. <kbd>↑</kbd>/<kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select. Commands work the same in the Presence chat, and are never sent to Omi-One as a task.</p>
+          <p>Type <code>/</code> in the prompt to open the command palette. <kbd>↑</kbd>/<kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select. Commands work the same in the Presence chat, and are never sent to Omi as a task.</p>
           <table className="help-modal__table">
             <tbody>
               {/* The same list the palette and the command parser use, so it can't drift. */}
@@ -486,7 +486,7 @@ function HelpModal({ onClose }) {
           <p>Drag the vertical splitters between the AI / Preview / Code panels to resize. Layout is persisted in <code>localStorage</code>.</p>
 
           <h4>Your project's files</h4>
-          <p>The code pane shows the real files in the project folder (⚙ Settings → workspace). <strong>▤ FILES</strong> switches it to the file list; the same button, now <strong>‹› CODE</strong>, switches back. Click a file to open it in a tab. Right-click a file, folder or tab for Save, Save as, Rename, Move, Duplicate, New file/folder, Copy path, Show in Explorer and Delete (to the Recycle Bin). <kbd>Ctrl</kbd>+<kbd>S</kbd> saves, <kbd>F2</kbd> renames, <kbd>Del</kbd> deletes. When Omi-One builds something, it writes <code>plan.md</code> first; it is always the first tab, and Omi-One ticks the steps off as it goes. The preview shows the project's HTML page (the one in front, or <code>index.html</code>).</p>
+          <p>The code pane shows the real files in the project folder (⚙ Settings → workspace). <strong>▤ FILES</strong> switches it to the file list; the same button, now <strong>‹› CODE</strong>, switches back. Click a file to open it in a tab. Right-click a file, folder or tab for Save, Save as, Rename, Move, Duplicate, New file/folder, Copy path, Show in Explorer and Delete (to the Recycle Bin). <kbd>Ctrl</kbd>+<kbd>S</kbd> saves, <kbd>F2</kbd> renames, <kbd>Del</kbd> deletes. When Omi builds something, it writes <code>plan.md</code> first; it is always the first tab, and Omi ticks the steps off as it goes. The preview shows the project's HTML page (the one in front, or <code>index.html</code>).</p>
 
           <h4>Skills</h4>
           <p>Click the <strong>SKILLS</strong> button (or <code>/skills</code>) to open the navigator. <kbd>U</kbd> uploads a folder from your file system, <kbd>R</kbd> re-scans the <code>skills/</code> folder. Every skill is a <code>SKILL.md</code> with YAML frontmatter (name + description) and a body of instructions the AI follows when the skill is run.</p>

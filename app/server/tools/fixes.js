@@ -1,4 +1,4 @@
-// Omi-One prepares fixes; you accept them. See ../fixes.js.
+// Omi prepares fixes; you accept them. See ../fixes.js.
 //
 // There is deliberately no tool to apply a fix: only you can, from Doctor &
 // fixes. Preparing one changes nothing on the PC.

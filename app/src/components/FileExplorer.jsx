@@ -107,7 +107,7 @@ export default function FileExplorer({ root, entries, openPaths, dirtyPaths, act
         <div className="fx__empty">
           This project folder is empty.
           <br />
-          Right-click to add a file, or ask Omi-One to build something.
+          Right-click to add a file, or ask Omi to build something.
         </div>
       ) : (
         <ul className="fx__tree" role="tree">{tree.children.map((c) => row(c, 0))}</ul>

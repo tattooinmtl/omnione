@@ -1,7 +1,7 @@
-// Personalities: how Omi-One talks, and with which voice.
+// Personalities: how Omi talks, and with which voice.
 //
 // A personality is a layer on top of mind/SOUL.md, never a replacement: the
-// soul is the user's description of who Omi-One is; a personality is a role
+// soul is the user's description of who Omi is; a personality is a role
 // it plays (a calm mentor, a pirate, a noir detective). Rules that keep the
 // user safe (approvals, honesty about what a tool did) apply in every role.
 
@@ -10,8 +10,8 @@ import { getPrefs } from './prefs.js';
 export const PRESETS = [
   {
     id: 'omi-one',
-    name: 'Omi-One',
-    tagline: 'Itself: curious, direct, a little playful.',
+    name: 'Omi',
+    tagline: 'Himself: curious, direct, a little playful.',
     tone: '', backstory: '', style: '', emoji: 'some', humor: 'some',
     voiceId: null, faceColor: '#5fa8ff',
   },
@@ -104,7 +104,7 @@ export function sanitizePersonality(p) {
   };
 }
 
-/* The part of the system prompt that sets the role. Empty for plain Omi-One
+/* The part of the system prompt that sets the role. Empty for plain Omi
  * with no language set. */
 export function personalityPrompt(prefs = getPrefs()) {
   const p = activePersonality(prefs);
@@ -120,7 +120,7 @@ export function personalityPrompt(prefs = getPrefs()) {
   return lines.join('\n');
 }
 
-/* The voice Omi-One speaks with: the personality's own, else Settings → Voice. */
+/* The voice Omi speaks with: the personality's own, else Settings → Voice. */
 export function speakingVoice(prefs = getPrefs()) {
   const v = prefs.voice;
   const p = activePersonality(prefs);

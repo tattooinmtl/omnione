@@ -7,7 +7,7 @@
 // shell: the buttons open popups instead and "on top" is not offered.
 
 export const WIDGETS = {
-  presence: { title: 'Omi-One', width: 360, height: 480 },
+  presence: { title: 'Omi', width: 360, height: 480 },
   emotion: { title: 'Emotion engine', width: 760, height: 440 },
   neural: { title: 'Neural network', width: 760, height: 520 },
 };

@@ -7,7 +7,7 @@ import { CommandOutput } from './AiPanel.jsx';
  * Sending goes through gwn:submit-prompt — the same path as the main
  * composer — so it is the same conversation, and the reply drives the face,
  * the emotion engine and the voice exactly as a spoken question does. It
- * works while Omi-One is busy too: a message interrupts the task, and
+ * works while Omi is busy too: a message interrupts the task, and
  * /btw asks on the side (the answer, from gwn:btw, shows here).
  *
  * The log is built from gwn:agent-event, which AiPanel re-broadcasts for
@@ -261,7 +261,7 @@ export default function PresenceChat() {
     <div className="pchat">
       <div className="pchat__log" ref={listRef} aria-live="polite">
         {log.length === 0 && (
-          <p className="presence__empty">Ask Omi-One anything. It answers here, out loud, and with its face.</p>
+          <p className="presence__empty">Ask Omi anything. It answers here, out loud, and with its face.</p>
         )}
         {log.map((m) => (m.role === 'approval'
           ? <ApprovalCard key={m.id} m={m} />
@@ -273,7 +273,7 @@ export default function PresenceChat() {
           ) : m.role === 'btw' ? (
             <div key={m.id} className={`pchat__msg is-btw${m.failed ? ' is-failed' : ''}`}>
               <div className="pchat__btw-q"><b>BTW</b> {m.question}</div>
-              <div>{m.text ?? 'Omi-One is answering…'}</div>
+              <div>{m.text ?? 'Omi is answering…'}</div>
             </div>
           ) : (
             <div key={m.id} className={`pchat__msg is-${m.role}${m.live ? ' is-live' : ''}`}>

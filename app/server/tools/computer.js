@@ -1,4 +1,4 @@
-// Omi-One's computer: a Linux desktop of its own on computers.globalwarningnetworks.com
+// Omi's computer: a Linux desktop of its own on computers.globalwarningnetworks.com
 // (one per account, in a gVisor container on the VPS, with Chromium, Python,
 // Node and git; every site it reaches goes through a logging proxy).
 //

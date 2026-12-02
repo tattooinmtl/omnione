@@ -5,7 +5,7 @@
 // origin; here they are re-dispatched as the usual `gwn:agent-event`, so the
 // face, the emotion engine and the brain react to runs started in any
 // window, while a window's own events (which it already has) are skipped.
-// With `mind`, what Omi-One does on its own time (/api/mind/events) is fed
+// With `mind`, what Omi does on its own time (/api/mind/events) is fed
 // in the same way, and its mood is reported.
 
 import { subscribeStream } from '../utils/stream.js';

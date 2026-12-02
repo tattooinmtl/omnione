@@ -9,7 +9,7 @@
 // A wake-word grammar does the filtering in the engine itself: it only
 // recognises speech that starts with "Omi One", "Hey Omi", "Okay Omi" or
 // "Omi", followed by free dictation. Background talk produces nothing. What
-// follows the wake word is what Omi-One is asked.
+// follows the wake word is what Omi is asked.
 
 import { spawn } from 'node:child_process';
 

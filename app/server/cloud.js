@@ -1,7 +1,7 @@
 // The connection to the user's account on omnione.globalwarningnetworks.com.
 //
 // Optional: nothing in OmniOne needs it to run. Connected, the app shows who
-// is signed in, Omi-One can read and (with the user's approval) post on the
+// is signed in, Omi can read and (with the user's approval) post on the
 // forum, and usage totals sync to the website profile.
 //
 // Connecting works like signing in to a CLI from Claude or ChatGPT: the app

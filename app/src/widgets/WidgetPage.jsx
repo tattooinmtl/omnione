@@ -44,9 +44,9 @@ export default function WidgetPage() {
   return (
     <div className={`widget widget--${kind}`}>
       <header className="widget__bar">
-        <span className="widget__title">{kind === 'presence' ? 'OMI-ONE' : WIDGETS[kind].title.toUpperCase()}</span>
+        <span className="widget__title">{kind === 'presence' ? 'OMI' : WIDGETS[kind].title.toUpperCase()}</span>
         <span className="widget__spacer" />
-        {kind !== 'presence' && <button type="button" onClick={() => native.open('presence')} title="Omi-One (Presence widget)">◉</button>}
+        {kind !== 'presence' && <button type="button" onClick={() => native.open('presence')} title="Omi (Presence widget)">◉</button>}
         {kind !== 'emotion' && <button type="button" onClick={() => native.open('emotion')} title="Open the emotion engine in its own window">Emotion</button>}
         {kind !== 'neural' && <button type="button" onClick={() => native.open('neural')} title="Open the neural network in its own window">Neural</button>}
         <button type="button" onClick={() => native.openApp('')} title="Open the main OmniOne window">App</button>

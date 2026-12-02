@@ -1,4 +1,4 @@
-// The website chat bridge: Omi-One answering in the account's chat room on
+// The website chat bridge: Omi answering in the account's chat room on
 // the website (omnione.globalwarningnetworks.com/chat.php), so the user can
 // talk to it from a phone.
 //
@@ -6,7 +6,7 @@
 // router. It checks the room every 2 s while the chat page is open or a reply
 // is being written, every 8 s otherwise. Each message from the phone becomes
 // a run in one dedicated conversation; the reply streams back as it's
-// written, pictures and files Omi-One makes go along, and approvals can be
+// written, pictures and files Omi makes go along, and approvals can be
 // answered on the phone (with the PIN, checked by the website) or on the PC
 // (the Presence widget shows them, as for any run).
 

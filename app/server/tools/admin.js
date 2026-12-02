@@ -1,4 +1,4 @@
-// run_as_admin: the one way Omi-One gets administrator rights, and only by
+// run_as_admin: the one way Omi gets administrator rights, and only by
 // asking.
 //
 // OmniOne itself never runs elevated, and nothing here changes that. A
@@ -7,7 +7,7 @@
 // after two separate yeses from the user:
 //
 //   1. OmniOne's approval window, in its own "administrator" style: the
-//      command, the folder, and Omi-One's reason in plain words. This tool's
+//      command, the folder, and Omi's reason in plain words. This tool's
 //      permission class is 'admin', which permissions.js always asks about —
 //      in every mode, bypass included — never remembers for the session, and
 //      refuses outright in plan mode and on the heartbeat.
